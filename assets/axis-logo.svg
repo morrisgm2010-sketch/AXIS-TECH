@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" width="800" height="192">
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@800&amp;family=Saira:wght@600');</style></defs>
+<g transform="translate(8 8) scale(1.6667)"><rect width="48" height="48" rx="11" fill="#1f5fd6"/><g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M15.5 15.5L32.5 32.5"/><path d="M32.5 15.5L27 21M21 27l-5.5 5.5"/><path d="M27 21a4.2 4.2 0 0 0-6 6" stroke="#ff8a00"/><circle cx="12.5" cy="12.5" r="3.6"/><circle cx="35.5" cy="35.5" r="3.6"/><circle cx="35.5" cy="12.5" r="3.6"/><circle cx="12.5" cy="35.5" r="3.6"/></g></g>
+<text x="106" y="54" font-family="Saira Semi Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="50" letter-spacing="1.5" fill="#0b1f5c">AXIS TECH</text>
+<text x="108" y="82" font-family="Saira, Arial, sans-serif" font-weight="600" font-size="19" letter-spacing="8.4" fill="#1f5fd6">innovations</text>
+</svg>

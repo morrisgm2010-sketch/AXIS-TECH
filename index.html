@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AXIS Tech Innovations</title>
+<meta name="description" content="AXIS Tech Innovations: business software, custom development, IT products, repairs, networking and CCTV for businesses across Kenya. Pay with M-Pesa.">
+<meta name="theme-color" content="#1f5fd6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%231f5fd6'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M15.5 15.5L32.5 32.5M32.5 15.5L27 21M21 27l-5.5 5.5'/%3E%3Cpath d='M27 21a4.2 4.2 0 0 0-6 6' stroke='%23ff8a00'/%3E%3Ccircle cx='12.5' cy='12.5' r='3.6'/%3E%3Ccircle cx='35.5' cy='35.5' r='3.6'/%3E%3Ccircle cx='35.5' cy='12.5' r='3.6'/%3E%3Ccircle cx='12.5' cy='35.5' r='3.6'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:title" content="AXIS Tech Innovations">
+<meta property="og:description" content="Software, hardware and support for Kenyan businesses.">
+<meta property="og:url" content="https://axistechinnovations.co.ke/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://axistechinnovations.co.ke/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"AXIS Tech Innovations","url":"https://axistechinnovations.co.ke/","telephone":"+254723012682","email":"info@axistechinnovations.co.ke","address":{"@type":"PostalAddress","addressCountry":"KE"},"currenciesAccepted":"KES","paymentAccepted":"M-Pesa, Cash, Bank transfer"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@50..125,100..900&family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#151b26,#eef1f6);--sea:light-dark(#f6f5f2,#171c25);
+--panel:light-dark(#fff,#1a202b);--line:light-dark(#e4e2dc,#2c3440);--mut:light-dark(#525866,#b2b8c4);
+--brown:light-dark(#8f4507,#ffb35c);--mag:#ff8a00;--blue:#1f5fd6;--blueh:#1749b0;--deep:#161b24;--ok:light-dark(#1d6b3a,#6fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:120px}
+@media(max-width:600px){table{font-size:0.8125rem}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:800;font-family:Saira,sans-serif}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:1.1875rem;line-height:1.25}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.band{padding:56px 0}.sea{background:var(--sea)}.dk{background:var(--deep);color:#eef1f6}.dk .mut{color:#b2b8c4}
+.mut{color:var(--mut)}.sm{font-size:0.875rem}.lead{font-size:1.1875rem;max-width:62ch}
+.note{font-size:0.8125rem;color:var(--brown);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.g3{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.split{display:grid;gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.dk .card{background:#212835;border-color:#323b4a}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{font-size:1rem;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--panel);width:100%}
+textarea{min-height:110px}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+label{font-weight:600;font-size:0.9375rem;display:block}
+label>input,label>select,label>textarea{margin-top:4px;font-weight:400}
+.ck{display:flex;gap:10px;align-items:center;font-weight:400;min-height:40px;cursor:pointer}
+.ck input{width:20px;height:20px;min-height:0;accent-color:var(--mag);flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:8px;border:2px solid currentColor;background:transparent;font-weight:800;cursor:pointer;text-decoration:none;font-size:0.9375rem}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.p:hover{background:var(--blueh);border-color:var(--blueh)}
+.btn.s{min-height:38px;padding:6px 12px;font-size:0.875rem}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.tag{display:inline-block;font-size:0.8125rem;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--sea);color:var(--ink)}
+.tag.m{background:var(--mag);color:#0b1f5c}.tag.b{background:transparent;border:1.5px solid var(--brown);color:var(--brown)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:40px;padding:6px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;font-size:0.9375rem}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip:hover{border-color:var(--ink)}
+svg.ic{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.ic .a{stroke:var(--mag)}.ic .f{fill:var(--mag);stroke:none}
+/* strip + header */
+.strip{background:var(--deep);color:#e6f0f2;font-size:0.875rem}
+.strip .wrap{display:flex;gap:10px 20px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-block:6px}
+.strip select{min-height:34px;padding:2px 8px;width:auto;background:#232a36;border-color:#3a4352;color:#fff;font-size:0.875rem}
+.strip label{display:flex;gap:8px;align-items:center;font-weight:400;font-size:0.875rem}
+.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;gap:12px;align-items:center;padding-block:10px}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none;flex:none}
+.logo svg{width:44px;height:44px;flex:none}.logo span{line-height:1}.logo b{display:block;font:800 1.5625rem/1 Saira,sans-serif;letter-spacing:.03em;color:var(--ink)}.logo i{display:block;font-style:normal;font-size:0.78125rem;letter-spacing:.42em;margin-top:3px;color:var(--blue)}footer .logo b{color:#fff}footer .logo i{color:#9dbbff}
+.search{position:relative;flex:1}
+.qres{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 30px #0003;max-height:70vh;overflow:auto;z-index:30}
+.qres a,.qres p{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line);margin:0}
+.qres a:hover,.qres a:focus{background:var(--sea)}
+.hb{position:relative;min-height:44px;padding:6px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer;font-weight:700;display:flex;gap:6px;align-items:center;flex:none}
+.hb svg{width:22px;height:22px}
+.cnt{background:var(--mag);color:#0b1f5c;font-weight:800;border-radius:99px;font-size:0.75rem;min-width:20px;padding:1px 6px;text-align:center}
+@media(max-width:640px){.logo span{display:none}.hb .lbl{display:none}.top{flex-wrap:wrap}.search{order:5;flex-basis:100%}}
+nav.scroll{display:flex;gap:2px;padding-bottom:6px;scrollbar-width:thin}
+nav a{padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:0.9375rem;white-space:nowrap}
+nav a{position:relative}nav a:hover{background:var(--sea)}nav a.on{color:var(--blue);background:transparent}nav a.on::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:3px;border-radius:3px;background:var(--mag)}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--bg) 0%,var(--sea) 100%);overflow:hidden;border-bottom:1px solid var(--line)}.hero .btn.p{background:var(--mag);border-color:var(--mag);color:#1c1204}.hero .btn.p:hover{background:#ff9d2e;border-color:#ff9d2e}.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding-block:40px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{max-width:16ch}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 0.75rem Saira,sans-serif;fill:#0b1f5c}
+.map .lab{font-weight:800;font-size:0.8125rem}
+.kpis{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:18px}
+.kpis div{font-size:0.875rem}.kpis b{display:block;font-size:1.25rem}
+/* tiles */
+.tile{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;transition:transform .15s}
+.tile:hover{transform:translateY(-3px);border-color:var(--mag)}
+.tile .i{width:46px;height:46px}
+.tile h3{margin:0}
+/* page head */
+.ph{background:var(--sea);padding:44px 0 36px;position:relative;overflow:hidden}
+.ph .wrap{position:relative}
+.ph .lead{margin-bottom:16px}
+.ph svg.contour{position:absolute;right:-60px;top:-40px;width:520px;opacity:.55;pointer-events:none}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:0;counter-reset:s}
+.steps div{padding:16px 18px 18px;border-top:4px solid var(--mag);background:var(--panel);border-right:1px solid var(--line)}
+.steps b{display:block;font-size:1.125rem;margin-bottom:4px}
+/* shop */
+.shop{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.shop{grid-template-columns:minmax(0,1fr)}}
+.filters{position:sticky;top:130px;display:grid;gap:16px}
+@media(max-width:900px){.filters{position:static}}
+.filters details summary{font-weight:800;cursor:pointer;min-height:40px;display:flex;align-items:center}
+.pgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.pc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px;position:relative}
+.pc:hover{border-color:var(--ink)}
+.pimg{aspect-ratio:4/3;background:var(--sea);border-radius:8px;display:grid;place-items:center;position:relative;cursor:pointer;border:0;padding:0;width:100%}
+.pimg svg{width:52%;height:auto;color:var(--ink)}
+.disc{position:absolute;left:8px;top:8px;background:var(--mag);color:#0b1f5c;font-weight:800;font-size:0.8125rem;padding:2px 8px;border-radius:6px}
+.wish{position:absolute;right:18px;top:18px;width:36px;height:36px;border-radius:50%;border:0;background:#fffd;cursor:pointer;display:grid;place-items:center;z-index:1}
+.wish svg{width:20px;height:20px;fill:none;stroke:#0b1f5c;stroke-width:2}
+.wish[aria-pressed=true] svg{fill:var(--mag);stroke:var(--mag)}
+.pc h3{font-size:0.9375rem;font-weight:600;margin:2px 0;cursor:pointer}
+.price{font-weight:800;font-size:1.125rem}.price s{font-weight:400;font-size:0.875rem;color:var(--mut);margin-left:6px}
+.meta{font-size:0.8125rem;color:var(--mut)}.low{color:var(--brown);font-weight:700}
+.pc .act{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:auto;flex-wrap:wrap}
+.pc .ck{min-height:32px;font-size:0.875rem}
+.deals{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.deals>*{scroll-snap-align:start}
+.cd{font-variant-numeric:tabular-nums;background:var(--mag);color:#0b1f5c;padding:4px 10px;border-radius:6px;font-weight:800}
+.cmpbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:25;background:var(--deep);color:#fff;padding:10px 14px;border-radius:12px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px #0005;max-width:calc(100% - 32px);flex-wrap:wrap}
+/* drawer */
+.scrim{position:fixed;inset:0;background:#0007;z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:41;display:flex;flex-direction:column;box-shadow:-10px 0 30px #0004}
+.drawer header{display:flex;gap:8px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.drawer .body{flex:1;overflow:auto;padding:16px}
+.drawer footer{border-top:1px solid var(--line);padding:16px;display:grid;gap:10px}
+.line{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.line .th{background:var(--sea);border-radius:8px;padding:6px;color:var(--ink)}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:32px;height:32px;border-radius:6px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer;font-weight:800}
+.tot{display:flex;justify-content:space-between}.tot.big{font-size:1.25rem;font-weight:800}
+.x{width:44px;height:44px;border:0;background:transparent;cursor:pointer;font-size:1.625rem;line-height:1;margin-left:auto}
+/* dialog */
+dialog{border:0;border-radius:14px;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100% - 32px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0008}
+.dlg{padding:22px}
+.dlg .x{position:absolute;right:8px;top:8px}
+/* misc */
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:60;font-weight:600;max-width:calc(100% - 32px)}
+.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;z-index:24;box-shadow:0 8px 20px #0004}
+.wa svg{width:30px;height:30px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--mag)}
+.tl{display:grid;gap:0}.tl div{display:grid;grid-template-columns:24px 1fr;gap:10px;padding-bottom:14px;position:relative}
+.tl div::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid var(--line);background:var(--bg);margin-top:3px}
+.tl div.d::before{background:var(--mag);border-color:var(--mag)}
+.tl div.c::before{border-color:var(--mag)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:0.875rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.acc details{border-bottom:1px solid var(--line)}.acc summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+.till{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}
+@media(max-width:700px){.till{grid-template-columns:minmax(0,1fr)}}
+.till .items{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.till .items button{min-height:64px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600;font-size:0.875rem;padding:6px}
+.rcpt{background:#fff;color:#0b1f5c;font:0.8125rem/1.5 ui-monospace,Menlo,monospace;padding:14px;border-radius:6px;border:1px dashed #9aa}
+.plan{display:flex;flex-direction:column;gap:10px}
+.plan.hl{border:2px solid var(--mag)}
+.plan ul{padding-left:18px;margin:0}
+.big{font-size:1.875rem;font-weight:800;line-height:1.1}
+input[type=range]{padding:0;border:0;accent-color:var(--mag);background:transparent}
+footer.ft{background:var(--deep);color:#c9ced8;padding:48px 0 24px;font-size:0.9375rem}
+footer.ft a{color:#fff;text-decoration:none}footer.ft a:hover{text-decoration:underline}
+footer.ft h3{color:#fff;font-size:1rem}
+footer.ft ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+
+/* ---- type system: Saira (variable wdth+wght, matches wordmark) + Inter (variable opsz+wght) ---- */
+:root{--tint:light-dark(#dfe9ff,#233a6b);--shadow:0 1px 2px #0b1f5c12,0 12px 28px -16px #0b1f5c4d;--disp:Saira,"Arial Narrow",sans-serif;--text:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--text);font-size:1.0625rem;line-height:1.65;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-feature-settings:"cv11","ss01"}
+h1,h2,h3,.big,.btn,.chip,nav a,.price,.tag,.hb,.cd,.disc,.steps b,.kpis b,.tot.big,legend,summary{font-family:var(--disp)}
+h1{font-size:clamp(2.3rem,1.5rem + 3.4vw,3.9rem);font-weight:800;font-stretch:84%;line-height:1.02;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(1.8rem,1.25rem + 2.1vw,2.75rem);font-weight:760;font-stretch:88%;line-height:1.06;text-wrap:balance}
+h3{font-size:1.22rem;font-weight:680;font-stretch:96%;line-height:1.28}
+.pc h3{font-family:var(--text);font-size:.97rem;font-weight:550;line-height:1.4}
+.lead{font-size:clamp(1.08rem,1rem + .45vw,1.3rem);line-height:1.6;max-width:60ch}
+p,li{max-width:72ch}.sm{font-size:.9375rem}.note{font-size:.875rem}
+label{font-size:.97rem}
+.btn{font-weight:680;font-stretch:96%;font-size:1.02rem;letter-spacing:.01em;border-radius:10px}
+.btn.s{font-size:.95rem}
+nav a{font-weight:620;font-stretch:94%;font-size:1.02rem}
+.chip{font-weight:620;font-stretch:96%}
+.tag{font-weight:700;font-stretch:96%;font-size:.84rem;padding:3px 10px}
+.price{font-weight:760;font-stretch:92%;font-variant-numeric:tabular-nums;font-size:1.25rem}
+.big{font-weight:780;font-stretch:88%;font-size:clamp(1.8rem,1.4rem + 1.4vw,2.3rem);font-variant-numeric:tabular-nums}
+td.n,.tot{font-variant-numeric:tabular-nums}
+.logo b{font-family:var(--disp)!important;font-weight:850!important;font-stretch:82%;font-size:1.65rem!important;letter-spacing:.02em}
+.logo i{font-family:var(--disp);font-weight:600;font-stretch:100%;font-size:.8rem}
+/* ---- surfaces & icons ---- */
+.card,.tile,.pc{border-radius:16px;box-shadow:var(--shadow)}
+.band{padding:clamp(48px,6vw,84px) 0}
+.ico{width:58px;height:58px;border-radius:15px;background:var(--sea);display:grid;place-items:center;padding:11px;margin-bottom:14px;color:var(--ink);flex:none}
+.row>.ico{margin-bottom:0}
+.tile .ico{margin-bottom:4px}
+svg.ic{stroke-width:2.2}.ic .t{fill:var(--tint)}.ic .w{fill:var(--panel)}
+.tile:hover .ico,.card:hover .ico{background:var(--tint)}
+/* ---- accessibility ---- */
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.dk :focus-visible,.strip :focus-visible,footer :focus-visible,.cmpbar :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--blue);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+main p a,main li a,.ft p a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.tag.b{color:var(--brown);border-color:currentColor}
+.ts{display:flex;gap:4px;align-items:center}
+.ts button{min-width:40px;min-height:34px;border-radius:8px;border:1.5px solid #3a4352;background:#232a36;color:#fff;cursor:pointer;font-family:var(--disp);font-weight:700;line-height:1}
+.ts button[aria-pressed=true]{background:#fff;color:#0b1f5c;border-color:#fff}
+.strip .wrap>span{flex:1 1 320px}
+.strip .ctl{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+@media (prefers-contrast:more){:root{--mut:light-dark(#26324d,#d6def5);--line:light-dark(#8693b3,#5d75b0)}}
+
+/* ---- badges ---- */
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:650;font-stretch:96%;letter-spacing:.01em;padding:4px 11px 3px;border-radius:99px;background:light-dark(#f0eee9,#262d39);color:light-dark(#3b4150,#d6dbe4);border:1px solid light-dark(#e2dfd7,#343d4c);line-height:1.2;vertical-align:middle}
+.tag.m{background:linear-gradient(135deg,#ffb04d,#ff8a00);color:#1c1204;border-color:transparent;box-shadow:0 2px 8px -2px #ff8a0080}
+.tag.b,.tag.ok,.tag.info{padding-left:9px}
+.tag.b::before,.tag.ok::before,.tag.info::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.tag.b{background:light-dark(#fff4e5,#3a2a12);color:light-dark(#8a4600,#ffc27a);border-color:light-dark(#ffd9a8,#5c4019)}
+.tag.ok{background:light-dark(#e8f7ee,#123222);color:light-dark(#15693b,#7ee0a8);border-color:light-dark(#bfe8cf,#1f5136)}
+.tag.info{background:light-dark(#eaf1ff,#17284a);color:light-dark(#1748ae,#9dbcff);border-color:light-dark(#c9dafd,#294476)}
+.tag.ok::before{box-shadow:0 0 0 3px light-dark(#15693b33,#7ee0a833)}
+.disc{left:10px;top:10px;padding:4px 9px 3px;border-radius:8px 8px 8px 2px;background:linear-gradient(135deg,#ffb04d,#ff7a00);color:#1c1204;font-size:.82rem;font-weight:800;box-shadow:0 4px 10px -3px #ff7a0099}
+.cnt{background:var(--mag);color:#1c1204;box-shadow:0 0 0 2px var(--bg);font-family:var(--disp);font-size:.75rem;min-width:22px;padding:2px 7px 1px}
+.cd{background:var(--ink);color:var(--bg);border-radius:8px;padding:4px 10px}
+.pimg{background:linear-gradient(160deg,var(--sea),light-dark(#eceae4,#202632))}
+.ico{background:light-dark(#f2f5fc,#1e2533)}
+.ph{background:var(--sea);border-bottom:1px solid var(--line)}
+.logo i{color:light-dark(#1f5fd6,#8fb2ff)}
+.steps div{border-top-color:var(--mag)}
+
+/* ---- locked header colour: brand blue in light and dark mode ---- */
+.hd{background:#1f5fd6;color:#fff;border-bottom:0;box-shadow:0 6px 18px -10px #0b1f5c99}
+.hd .logo rect{fill:#fff}.hd .logo g{stroke:#1f5fd6}
+.hd .logo b{color:#fff}.hd .logo i{color:#d4e3ff}
+.hd nav a{color:#fff}.hd nav a:hover{background:#ffffff24}.hd nav a.on{color:#fff}.hd nav a.on::after{background:#ff8a00}
+.hd .hb{background:#ffffff1f;border-color:#ffffff59;color:#fff}.hd .hb:hover{background:#ffffff33}
+.hd .hb .cnt{box-shadow:0 0 0 2px #1f5fd6}
+.hd .search input{background:#fff;color:#151b26;border-color:#fff}
+.hd .search input::placeholder{color:#5d6573}
+.hd .qres{color:var(--ink)}
+.hd :focus-visible{outline-color:#fff}
+
+/* ---- blended palette: blue + teal + orange, with indigo, green and rose supports ---- */
+:root{--teal:#0e9488;--sky:light-dark(#eaf2ff,#111d35);--mint:light-dark(#e4f6f2,#0f2a29);--peach:light-dark(#fff1e3,#2c1f12);--deep:#0b1f5c}
+.sky{background:var(--sky)}.mint{background:var(--mint)}.peach{background:var(--peach)}
+.strip{background:#0b1f5c}
+.hero{background:radial-gradient(60% 70% at 0% 0%,light-dark(#cfe0ff,#1a3270) 0,transparent 70%),radial-gradient(50% 60% at 100% 10%,light-dark(#ffd9b0,#4a2c10) 0,transparent 70%),radial-gradient(60% 70% at 70% 100%,light-dark(#c3eee6,#0f3b37) 0,transparent 70%),light-dark(#f4f8ff,#0f1526);border-bottom:0}
+.hero h1 em{background:linear-gradient(90deg,#1f5fd6,#0e9488);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ph{border-bottom:0}
+.ph.h1{background:linear-gradient(120deg,light-dark(#dde8ff,#16264a),light-dark(#e3f6f2,#10302d))}
+.ph.h2{background:linear-gradient(120deg,light-dark(#e3f6f2,#10302d),light-dark(#fff0df,#2e2012))}
+.ph.h3{background:linear-gradient(120deg,light-dark(#fff0df,#2e2012),light-dark(#e6ecff,#1a2450))}
+.dk{background:linear-gradient(130deg,#0b1f5c 0%,#1b4fc0 55%,#0b7f86 100%);color:#fff}.dk .mut{color:#d2ddf6}
+.dk .card{background:#ffffff14;border-color:#ffffff2e}
+.dk .steps div{background:#ffffff12;border-right-color:#ffffff22;color:#fff}.dk .steps .mut{color:#cdd9f5}
+footer.ft{background:linear-gradient(160deg,#0b1f5c,#0a173f);color:#cdd6ee}
+[style*="--c"]{--ct:color-mix(in srgb,var(--c) 15%,var(--panel))}
+[style*="--c"] .ico{background:var(--ct)}
+[style*="--c"] .ico .a{stroke:var(--c)}[style*="--c"] .ico .f{fill:var(--c)}[style*="--c"] .ico .t{fill:color-mix(in srgb,var(--c) 22%,var(--panel))}
+.card[style*="--c"],.tile[style*="--c"]{border-top:4px solid var(--c)}
+.tile[style*="--c"]:hover{border-color:var(--c)}
+.pc[style*="--c"] .pimg{background:linear-gradient(160deg,var(--ct),color-mix(in srgb,var(--c) 6%,var(--panel)))}
+.pc[style*="--c"] .pimg .a{stroke:var(--c)}.pc[style*="--c"] .pimg .f{fill:var(--c)}.pc[style*="--c"] .pimg .t{fill:color-mix(in srgb,var(--c) 22%,var(--panel))}
+.btn.t{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip[aria-pressed=true]{background:linear-gradient(135deg,#1f5fd6,#0e9488);border-color:transparent;color:#fff}
+.cd{background:linear-gradient(135deg,#1f5fd6,#0e9488);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#" id="skip">Skip to main content</a>
+<div class="strip"><div class="wrap"><span>Call or WhatsApp <a href="tel:+254723012682" style="color:#fff">0723 012 682</a> · <a href="mailto:info@axistechinnovations.co.ke" style="color:#fff">info@axistechinnovations.co.ke</a></span><div class="ctl"><div class="ts" role="group" aria-label="Text size"><span style="margin-right:4px">Text size</span><button data-ts="100" aria-pressed="true" aria-label="Normal text">A</button><button data-ts="112.5" aria-pressed="false" aria-label="Larger text" style="font-size:1.1em">A</button><button data-ts="125" aria-pressed="false" aria-label="Largest text" style="font-size:1.25em">A</button></div><label>Deliver to <select id="zone" aria-label="Delivery location"></select></label></div></div></div>
+<header class="hd">
+ <div class="wrap top">
+  <a href="#home" class="logo" aria-label="AXIS Tech Innovations home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#1f5fd6"/><g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M15.5 15.5L32.5 32.5"/><path d="M32.5 15.5L27 21M21 27l-5.5 5.5"/><path d="M27 21a4.2 4.2 0 0 0-6 6" stroke="#ff8a00"/><circle cx="12.5" cy="12.5" r="3.6"/><circle cx="35.5" cy="35.5" r="3.6"/><circle cx="35.5" cy="12.5" r="3.6"/><circle cx="12.5" cy="35.5" r="3.6"/></g></svg><span><b>AXIS TECH</b><i>innovations</i></span></a>
+  <div class="search"><input id="q" type="search" placeholder="Search laptops, CCTV, POS, repairs…" autocomplete="off" aria-label="Search products, services and guides"><div id="qres" class="qres" hidden></div></div>
+  <button class="hb" id="openQuote" aria-label="Open quote basket"><svg viewBox="0 0 48 48" class="ic"><path d="M10 6h22l8 8v28H10z"/><path d="M17 22h14M17 29h14M17 36h8" class="a"/></svg><span class="lbl">Quote</span><span id="qn" class="cnt">0</span></button>
+  <button class="hb" id="openCart" aria-label="Open cart"><svg viewBox="0 0 48 48" class="ic"><path d="M4 8h7l5 24h22l5-16H14"/><circle cx="19" cy="40" r="3" class="f"/><circle cx="35" cy="40" r="3" class="f"/></svg><span class="lbl">Cart</span><span id="cn" class="cnt">0</span></button>
+ </div>
+ <nav class="wrap scroll" id="nav" aria-label="Main">
+  <a href="#home">Home</a><a href="#about">About &amp; projects</a><a href="#solutions">Solutions</a><a href="#development">Development</a><a href="#shop">Shop</a><a href="#repair">Repair &amp; maintenance</a><a href="#networking">Networking &amp; security</a><a href="#industries">Industries</a><a href="#resources">Resources</a><a href="#contact">Contact us</a>
+ </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- HOME -->
+<section data-page="home">
+ <div class="hero"><div class="wrap">
+  <div>
+   <h1>Software, hardware and support for <em>Kenyan businesses</em></h1>
+   <p class="lead">AXIS Tech Innovations supplies the computers, networks and business systems you run on, builds the software you can't buy off the shelf, and keeps it all working.</p>
+   <div class="row"><a class="btn p" href="#shop">Shop IT products</a><button class="btn" data-go="finder">Find my solution</button><a class="btn" href="#repair">Book a repair</a></div>
+   <div class="kpis"><div><b>M-Pesa</b>card, bank or LPO</div><div><b>Countrywide</b>delivery and on-site support</div><div><b>One team</b>supply, build, install, maintain</div></div>
+  </div>
+  <svg class="map" viewBox="0 0 640 470" role="img" aria-label="Illustrated map of a business connected by AXIS: head office server room, branch POS till, CCTV at the gate, office Wi-Fi, repair desk and cloud backup, linked by a magenta route">
+   
+   <path d="M40 60C120 20 260 30 330 50s200-10 260 40 30 150 10 220-80 140-200 140-250 10-330-30S10 320 20 220 0 90 40 60z" fill="#ffffff" stroke="#0b1f5c" stroke-width="2"/>
+   <g fill="none" stroke="#1f5fd6" stroke-width="1" opacity=".35">
+    <path d="M80 100c80-40 200-30 260-10s170 0 210 40 20 130 0 180-80 100-180 100-220 0-280-40S50 260 55 200 40 130 80 100z"/>
+    <path d="M130 140c60-30 160-20 210-5s120 0 150 30 10 100-10 130-70 70-150 70-170-5-210-35S95 240 100 195s0-40 30-55z"/>
+    <path d="M190 180c40-20 110-15 150-5s80 5 100 25 5 65-10 85-50 40-110 40-110-5-135-25-30-55-25-80 5-28 30-40z"/>
+    <path d="M250 215c30-10 70-8 95 0s45 10 50 25-5 40-30 50-60 10-90 0-40-25-40-45 0-22 15-30z"/>
+   </g>
+   <g stroke="#151b26" stroke-opacity=".08">
+    <path d="M0 117.5h640M0 235h640M0 352.5h640M160 0v470M320 0v470M480 0v470"/>
+   </g>
+   <g font-size="11" fill="#525866"><text x="6" y="113">1.28° S</text><text x="6" y="231">1.29° S</text><text x="6" y="348">1.30° S</text><text x="164" y="462">36.81° E</text><text x="324" y="462">36.82° E</text><text x="484" y="462">36.83° E</text></g>
+   <path d="M150 120L320 250L520 150M320 250L470 360M320 250L170 350M150 120L120 260" fill="none" stroke="#ff8a00" stroke-width="3.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+   <g data-node="router" transform="translate(296 222)"></g>
+   <g data-node="cloud" transform="translate(496 120)"></g>
+   <g data-node="pos" transform="translate(446 332)"></g>
+   <g data-node="camera" transform="translate(146 322)"></g>
+   <g data-node="laptop" transform="translate(126 92)"></g>
+   <g data-node="wrench" transform="translate(96 232)"></g>
+   <text class="lab" x="270" y="296">Head office server room</text>
+   <text class="lab" x="470" y="104">Cloud backup</text>
+   <text class="lab" x="400" y="410">Branch till · M-Pesa ready</text>
+   <text class="lab" x="118" y="400">CCTV · main gate</text>
+   <text class="lab" x="104" y="76">Wi-Fi · 2nd floor</text>
+   <text class="lab" x="44" y="300">Repair desk</text>
+  </svg>
+ </div></div>
+
+ <div class="band"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="mut lead">Pick a starting point. Every service can be bundled into one quote.</p>
+  <div class="g" id="svcTiles" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"></div>
+ </div></div>
+
+ <div class="band mint" id="finder"><div class="wrap">
+  <div class="row" style="justify-content:space-between"><h2 style="margin:0">Solution finder</h2><span class="tag b">Estimates are placeholders</span></div>
+  <p class="lead">Tell us what kind of business you run. We'll list the software and hardware that usually fits, with a price range you can tick, adjust and send for a firm quote.</p>
+  <div class="chips" id="finderChips" role="group" aria-label="Business type"></div>
+  <div class="split" style="margin-top:20px">
+   <div class="card" id="finderList"></div>
+   <div class="card" id="finderSum"></div>
+  </div>
+ </div></div>
+
+ <div class="band peach"><div class="wrap">
+  <div class="row" style="justify-content:space-between;margin-bottom:14px"><div class="row"><h2 style="margin:0">Deals of the day</h2><span>Ends in <span class="cd" id="cd">--:--:--</span></span></div><a class="btn s" href="#shop">See all products</a></div>
+  <div class="deals" id="deals"></div>
+ </div></div>
+
+ <div class="band dk"><div class="wrap">
+  <h2>How a project runs with AXIS</h2>
+  <p class="mut lead">The same five steps whether it's a single laptop order, a new office network or a custom system.</p>
+  <div class="steps" id="stepsHome"></div>
+ </div></div>
+
+ <div class="band sky"><div class="wrap split">
+  <div><h2>Why businesses choose one partner for IT</h2><p class="lead mut">Buying hardware from one shop, software from another and support from a third means three people to call when something breaks. AXIS covers all three.</p><a class="btn p" href="#contact">Talk to us</a></div>
+  <div class="g" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))" id="whyList"></div>
+ </div></div>
+
+ <div class="band sky"><div class="wrap">
+  <div class="row" style="justify-content:space-between;margin-bottom:14px"><h2 style="margin:0">Recent projects</h2><a class="btn s" href="#about">All projects</a></div>
+  
+  <div class="g3" id="homeProjects"></div>
+ </div></div>
+</section>
+
+<!-- ABOUT -->
+<section data-page="about" hidden>
+ <div class="ph h1"><div class="wrap"><h1>About AXIS &amp; our projects</h1><p class="lead">A Kenyan technology company that supplies, builds and supports the systems businesses run on.</p><p class="note">Company story and team below are placeholders.</p></div></div>
+ <div class="band"><div class="wrap split">
+  <div><h2>Our story</h2><p>AXIS Tech Innovations started with a simple idea: a business should be able to buy its computers, get its software set up and call for help from one team that knows its setup. [Founding year, founders and milestones to be supplied by AXIS.]</p><p>Today we serve retailers, schools, clinics, hotels, SACCOs and offices with hardware supply, business software, custom development, networking, security and preventive maintenance.</p>
+   <div class="g" style="margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><div class="card"><h3>Mission</h3><p class="mut sm">Make dependable technology simple and affordable for Kenyan businesses.</p></div><div class="card"><h3>Vision</h3><p class="mut sm">To be the IT partner East African businesses grow with.</p></div></div></div>
+  <div><h2>What we stand for</h2><div class="g" id="values" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"></div></div>
+ </div></div>
+ <div class="band peach"><div class="wrap">
+  <h2>Our projects</h2><p class="note">Uzaduka POS and FikaSokoni descriptions are short drafts. Send details to expand them.</p>
+  <div class="chips" id="projChips" style="margin-bottom:18px" role="group" aria-label="Filter projects"></div>
+  <div class="g3" id="projects"></div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <h2>Team</h2><p class="note">Names and photos to be supplied.</p>
+  <div class="g" id="team"></div>
+ </div></div>
+</section>
+
+<!-- SOLUTIONS -->
+<section data-page="solutions" hidden>
+ <div class="ph h2"><div class="wrap"><h1>Business software solutions</h1><p class="lead">Accounting, ERP, point of sale, payroll, school and clinic systems, set up for Kenyan tax and payments and supported by people you can call.</p><div class="row"><button class="btn p" data-go="tillDemo">Try the POS demo</button><a class="btn" href="#industries">Solutions by industry</a></div></div></div>
+ <div class="band"><div class="wrap"><div class="g3" id="solList"></div></div></div>
+ <div class="band mint" id="tillDemo"><div class="wrap">
+  <h2>Try it: a retail till with M-Pesa</h2><p class="lead">Tap products to ring them up, then take payment. This is how a POS we install feels at the counter.</p><p class="note">Demo only. No payment request is sent.</p>
+  <div class="till">
+   <div class="card"><div class="items" id="tillItems"></div></div>
+   <div class="card"><div id="tillCart"></div></div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap"><h2>Licences and subscriptions</h2><p class="mut">Buy software licences straight from the shop, or ask us to set them up.</p><div class="pgrid" id="softShop"></div></div></div>
+</section>
+
+<!-- DEVELOPMENT -->
+<section data-page="development" hidden>
+ <div class="ph h3"><div class="wrap"><h1>Software &amp; web development</h1><p class="lead">Websites, online shops, mobile apps and custom systems, with M-Pesa, KRA eTIMS, SMS and bank integrations built in.</p><button class="btn p" data-go="estimator">Estimate my project</button></div></div>
+ <div class="band"><div class="wrap"><div class="g3" id="devList"></div></div></div>
+ <div class="band dk"><div class="wrap"><h2>How we build</h2><div class="steps" id="stepsDev"></div><p class="mut sm" style="margin-top:14px">You approve the design before we write code, and you own the source code and data when we hand over.</p></div></div>
+ <div class="band sky" id="estimator"><div class="wrap">
+  <div class="row" style="justify-content:space-between"><h2 style="margin:0">Project estimator</h2><span class="tag b">Placeholder rates</span></div>
+  <p class="lead">Choose what you need. You'll get a rough budget and timeline, which we firm up after a short call.</p>
+  <div class="split">
+   <div class="card"><label>What are you building?<select id="estType"></select></label><p style="margin:16px 0 4px;font-weight:700">Features</p><div id="estFeat"></div></div>
+   <div class="card" id="estOut"></div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap"><h2>Tools we work with</h2><div class="g" id="stack"></div></div></div>
+</section>
+
+<!-- SHOP -->
+<section data-page="shop" hidden>
+ <div class="ph h1"><div class="wrap"><h1>IT shop</h1><p class="lead">Laptops, desktops, printers, networking, CCTV, power and software, with warranty, delivery across Kenya and M-Pesa checkout.</p><p class="note">Product names, stock and prices (KES, incl. 16% VAT) are placeholders.</p></div></div>
+ <div class="band" style="padding-top:28px"><div class="wrap">
+  <div class="chips scroll" id="catChips" style="flex-wrap:nowrap;padding-bottom:8px;margin-bottom:18px" role="group" aria-label="Categories"></div>
+  <div class="shop">
+   <aside class="filters card">
+    <label>Search the shop<input id="sq" type="search" placeholder="e.g. 24 inch monitor"></label>
+    <label>Sort by<select id="sort"><option value="pop">Recommended</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="disc">Biggest discount</option></select></label>
+    <label>Max price: <span id="maxv"></span><input id="maxp" type="range" min="2000" max="150000" step="1000" value="150000"></label>
+    <div><p style="margin:0 0 4px;font-weight:700">Show</p>
+     <label class="ck"><input type="checkbox" id="fStock"> In stock only</label>
+     <label class="ck"><input type="checkbox" id="fDeal"> On offer</label>
+     <label class="ck"><input type="checkbox" id="fRef"> Refurbished</label>
+     <label class="ck"><input type="checkbox" id="fWish"> My wishlist</label></div>
+    <div class="sm mut" id="zoneInfo"></div>
+    <div class="card sm" style="background:var(--sea);border:0"><b>Buying for a business?</b><br>Add items to a quote for bulk pricing, LPOs and KRA PIN invoices.</div>
+   </aside>
+   <div>
+    <div class="row" style="justify-content:space-between;margin-bottom:10px"><span id="pcount" class="mut"></span></div>
+    <div class="pgrid" id="pgrid"></div>
+    <div id="recentWrap" hidden style="margin-top:36px"><h2 style="font-size:1.5rem">Recently viewed</h2><div class="deals" id="recent"></div></div>
+   </div>
+  </div>
+ </div></div>
+</section>
+
+<!-- REPAIR -->
+<section data-page="repair" hidden>
+ <div class="ph h3"><div class="wrap"><h1>Repair &amp; preventive maintenance</h1><p class="lead">Laptops, desktops, printers, servers and UPS units fixed in our workshop or on site, and maintenance plans that stop breakdowns before they happen.</p><div class="row"><button class="btn p" data-go="book">Book a repair</button><button class="btn" data-go="track">Track a repair</button></div></div></div>
+ <div class="band"><div class="wrap">
+  <h2>Repair services</h2><p class="note">Starting prices are placeholders. Every job begins with a diagnosis and a quote you approve.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Service</th><th>Typical turnaround</th><th class="n">From (KES)</th></tr></thead><tbody id="repairTbl"></tbody></table></div>
+ </div></div>
+ <div class="band peach"><div class="wrap">
+  <h2>Preventive maintenance plans</h2>
+  <label style="max-width:420px;margin-bottom:18px">Devices to cover: <span id="devN">20</span><input type="range" id="devs" min="1" max="200" value="20"></label>
+  <div class="g3" id="plans"></div>
+  <p class="note" style="margin-top:12px">Plan prices are placeholders.</p>
+ </div></div>
+ <div class="band"><div class="wrap split">
+  <div class="card" id="book"><h2>Book a repair</h2>
+   <form id="bookF" class="g" style="grid-template-columns:minmax(0,1fr)">
+    <label>Your name<input name="n" required></label>
+    <label>Phone<input name="p" type="tel" required placeholder="07XX XXX XXX"></label>
+    <label>Device<select name="d"><option>Laptop</option><option>Desktop</option><option>Printer</option><option>Server</option><option>UPS</option><option>Network device</option><option>Other</option></select></label>
+    <label>What's wrong?<textarea name="i" required></textarea></label>
+    <label>How should we get it?<select name="m"><option>I'll drop it off</option><option>Pick it up from me</option><option>Fix it on site</option></select></label>
+    <button class="btn p">Book repair</button>
+   </form>
+   <div id="bookOut"></div>
+  </div>
+  <div class="card" id="track"><h2>Track a repair</h2><p class="mut sm">Enter the ticket number from your booking and we'll send you the latest status.</p>
+   <form id="trackF" class="row"><input id="tk" placeholder="AXR-0000" style="flex:1;min-width:160px" aria-label="Ticket number"><button class="btn p">Track</button></form>
+   <div id="trackOut" style="margin-top:18px"></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- NETWORKING -->
+<section data-page="networking" hidden>
+ <div class="ph h2"><div class="wrap"><h1>Networking &amp; security</h1><p class="lead">Structured cabling, office Wi-Fi, firewalls, CCTV and access control, designed, installed and monitored by one team.</p><div class="row"><button class="btn p" data-go="planner">Plan my network</button><button class="btn" data-go="audit">Check my security</button></div></div></div>
+ <div class="band"><div class="wrap"><div class="g3" id="netList"></div></div></div>
+ <div class="band mint" id="planner"><div class="wrap">
+  <div class="row" style="justify-content:space-between"><h2 style="margin:0">Network planner</h2><span class="tag b">Placeholder prices</span></div>
+  <p class="lead">Describe your premises. You'll get a starting equipment list and budget.</p>
+  <div class="split">
+   <div class="card g" style="grid-template-columns:minmax(0,1fr)">
+    <label>People using the network: <span id="vU"></span><input type="range" id="nU" min="2" max="200" value="25"></label>
+    <label>Floors or buildings: <span id="vF"></span><input type="range" id="nF" min="1" max="10" value="1"></label>
+    <label>CCTV cameras: <span id="vC"></span><input type="range" id="nC" min="0" max="64" value="8"></label>
+    <label>Doors with access control: <span id="vD"></span><input type="range" id="nD" min="0" max="10" value="1"></label>
+    <div><label class="ck"><input type="checkbox" id="nFw" checked> Business firewall</label><label class="ck"><input type="checkbox" id="nWan"> Backup internet line (failover)</label><label class="ck"><input type="checkbox" id="nNas"> File server / NAS backup</label></div>
+   </div>
+   <div class="card" id="planOut"></div>
+  </div>
+ </div></div>
+ <div class="band" id="audit"><div class="wrap split">
+  <div><h2>Ten-question security check</h2><p class="lead mut">Answer honestly. Your score and a to-do list update as you go. Nothing leaves this page.</p><div id="auditScore"></div></div>
+  <div class="card" id="auditQ"></div>
+ </div></div>
+</section>
+
+<!-- INDUSTRIES -->
+<section data-page="industries" hidden>
+ <div class="ph h1"><div class="wrap"><h1>Industries we serve</h1><p class="lead">Different businesses break in different ways. Here's what we usually set up for each, and the problems it solves.</p></div></div>
+ <div class="band"><div class="wrap"><div class="g3" id="indList"></div></div></div>
+</section>
+
+<!-- RESOURCES -->
+<section data-page="resources" hidden>
+ <div class="ph h2"><div class="wrap"><h1>Resources</h1><p class="lead">Practical guides on buying, running and protecting business IT, plus answers to the questions customers ask most.</p></div></div>
+ <div class="band"><div class="wrap">
+  <div class="row" style="margin-bottom:16px"><input id="rq" type="search" placeholder="Search guides" style="max-width:320px" aria-label="Search guides"><div class="chips" id="rChips" role="group" aria-label="Topics"></div></div>
+  <div class="g3" id="guides"></div>
+ </div></div>
+ <div class="band sky"><div class="wrap split">
+  <div><h2>Frequently asked questions</h2><div class="acc" id="faq"></div></div>
+  <div><h2>Downloads</h2><p class="note">Documents to be supplied by AXIS.</p><div id="downloads" class="g" style="grid-template-columns:minmax(0,1fr)"></div></div>
+ </div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact" hidden>
+ <div class="ph h3"><div class="wrap"><h1>Contact us</h1><p class="lead">Call, WhatsApp, email or visit. Tell us what you need and the right person will get back to you.</p><p class="note">Office address and opening hours are placeholders.</p></div></div>
+ <div class="band"><div class="wrap split">
+  <div class="card"><h2>Send a message</h2>
+   <form id="contactF" class="g" style="grid-template-columns:minmax(0,1fr)">
+    <label>Name<input name="n" required></label>
+    <div class="g" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))"><label>Phone<input name="p" type="tel" required></label><label>Email<input name="e" type="email"></label></div>
+    <label>Company (optional)<input name="c"></label>
+    <label>Topic<select name="t"><option>Buy IT products</option><option>Business software</option><option>Custom development</option><option>Repair or maintenance</option><option>Networking or CCTV</option><option>Something else</option></select></label>
+    <label>Message<textarea name="m" required></textarea></label>
+    <div class="row"><button class="btn p">Prepare message</button><span class="sm mut">Include my quote basket: <span id="cqn">0</span> items</span></div>
+   </form>
+   <div id="contactOut"></div>
+  </div>
+  <div class="g" style="grid-template-columns:minmax(0,1fr)">
+   <div class="card"><h3>Talk to us</h3><p>Phone: <b>+254 723 012 682</b><br>WhatsApp: <b>+254 723 012 682</b><br>Email: <b>info@axistechinnovations.co.ke</b></p><div class="row"><a class="btn s p" href="https://wa.me/254723012682" target="_blank" rel="noopener">WhatsApp us</a><a class="btn s" href="tel:+254723012682">Call</a></div></div>
+   <div class="card"><h3>Opening hours</h3><table><tbody><tr><td>Monday to Friday</td><td class="n">8:00 am – 6:00 pm</td></tr><tr><td>Saturday</td><td class="n">9:00 am – 2:00 pm</td></tr><tr><td>Sunday &amp; public holidays</td><td class="n">Emergency support only</td></tr></tbody></table></div>
+   <div class="card" style="padding:0;overflow:hidden"><svg viewBox="0 0 400 200" style="display:block;width:100%;height:auto" role="img" aria-label="Location sketch of the AXIS office"><rect width="400" height="200" fill="#ffffff"/><path d="M0 120h400M140 0v200M0 40l400 60M290 0l-40 200" stroke="#dce8fb" stroke-width="14"/><path d="M0 120h400M140 0v200" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/><g fill="none" stroke="#1f5fd6" opacity=".4"><circle cx="330" cy="40" r="20"/><circle cx="330" cy="40" r="34"/></g><path d="M200 62c-14 0-22 10-22 21 0 16 22 35 22 35s22-19 22-35c0-11-8-21-22-21z" fill="#ff8a00"/><circle cx="200" cy="83" r="7" fill="#fff"/><text x="232" y="88" font-weight="800" font-size="14" fill="#0b1f5c">AXIS office</text><text x="232" y="106" font-size="12" fill="#0b1f5c">Address to be confirmed</text></svg><p class="sm" style="padding:12px 16px;margin:0">[Building, street and town, Kenya]</p></div>
+  </div>
+ </div></div>
+</section>
+
+<section data-page="privacy" hidden><div class="ph h1"><div class="wrap"><h1>Privacy policy</h1><p class="lead">How AXIS Tech Innovations collects and uses your personal data.</p></div></div><div class="band"><div class="wrap" style="max-width:820px">
+<p>AXIS Tech Innovations ("AXIS", "we") respects your privacy and handles personal data in line with Kenya's Data Protection Act, 2019.</p>
+<h3>What we collect</h3><p>Your name, phone number, email, delivery address, company name and KRA PIN when you order, book a repair, request a quote or contact us. We do not store card details or your M-Pesa PIN.</p>
+<h3>How we use it</h3><p>To process and deliver orders, issue invoices, provide support and repairs, reply to enquiries and, if you subscribe, send occasional tech tips. You can unsubscribe at any time.</p>
+<h3>Sharing</h3><p>We share only what is needed with delivery partners, payment providers and KRA for tax invoicing. We never sell your data.</p>
+<h3>Your rights</h3><p>You can ask to see, correct or delete your data by emailing info@axistechinnovations.co.ke.</p>
+<h3>Cookies and storage</h3><p>This site stores your cart, wishlist and preferences in your own browser so they are there when you return.</p></div></div></section>
+<section data-page="terms" hidden><div class="ph h2"><div class="wrap"><h1>Terms of sale</h1><p class="lead">The terms that apply when you buy from AXIS Tech Innovations.</p></div></div><div class="band"><div class="wrap" style="max-width:820px">
+<h3>Prices</h3><p>Prices are in Kenya shillings and include 16% VAT unless stated. We confirm price and stock before dispatch; if an item is unavailable we will offer an alternative or a full refund.</p>
+<h3>Payment</h3><p>We accept M-Pesa, pay on delivery in selected areas, bank transfer and approved LPOs. Orders are dispatched once payment is confirmed, except pay on delivery.</p>
+<h3>Delivery</h3><p>Delivery times and fees shown at checkout are estimates. Please check goods on delivery and report any damage within 24 hours.</p>
+<h3>Warranty</h3><p>New products carry the manufacturer's warranty shown on each product. Warranty does not cover physical damage, liquid damage, power surges or unauthorised repairs.</p>
+<h3>Services</h3><p>Installation, development and repair work is quoted in writing. Work starts after you approve the quote.</p></div></div></section>
+<section data-page="returns" hidden><div class="ph h3"><div class="wrap"><h1>Returns &amp; refunds</h1><p class="lead">What to do if something isn't right.</p></div></div><div class="band"><div class="wrap" style="max-width:820px">
+<h3>Faulty or wrong items</h3><p>Tell us within 7 days of delivery. We will repair, replace or refund once we have inspected the item.</p>
+<h3>Change of mind</h3><p>Unopened items in original packaging can be returned within 7 days. Software licences, consumables and items made or ordered specially for you cannot be returned.</p>
+<h3>Refunds</h3><p>Approved refunds are paid to the original payment method, usually within 7 working days.</p>
+<h3>How to return</h3><p>WhatsApp or call 0723 012 682 or email info@axistechinnovations.co.ke with your order number.</p></div></div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+ <div class="g" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:28px">
+  <div><a href="#home" class="logo" style="color:#fff"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#1f5fd6"/><g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><path d="M15.5 15.5L32.5 32.5"/><path d="M32.5 15.5L27 21M21 27l-5.5 5.5"/><path d="M27 21a4.2 4.2 0 0 0-6 6" stroke="#ff8a00"/><circle cx="12.5" cy="12.5" r="3.6"/><circle cx="35.5" cy="35.5" r="3.6"/><circle cx="35.5" cy="12.5" r="3.6"/><circle cx="12.5" cy="35.5" r="3.6"/></g></svg><span><b>AXIS TECH</b><i>innovations</i></span></a><p class="sm" style="margin-top:12px">Software, hardware and IT support for businesses across Kenya.</p><p class="sm">Pay with M-Pesa, Visa, Mastercard, bank transfer or LPO.</p></div>
+  <div><h3>Shop</h3><ul id="ftShop"></ul></div>
+  <div><h3>Services</h3><ul><li><a href="#solutions">Business software</a></li><li><a href="#development">Development</a></li><li><a href="#repair">Repair &amp; maintenance</a></li><li><a href="#networking">Networking &amp; security</a></li><li><a href="#industries">Industries</a></li></ul></div>
+  <div><h3>Company</h3><ul><li><a href="#about">About &amp; projects</a></li><li><a href="#resources">Guides &amp; FAQs</a></li><li><a href="#contact">Contact</a></li><li><a href="#privacy">Privacy policy</a></li><li><a href="#terms">Terms of sale</a></li><li><a href="#returns">Returns &amp; refunds</a></li></ul>
+   <form id="newsF" style="margin-top:14px"><label style="color:#fff">Tech tips by email<input type="email" required placeholder="you@company.co.ke" style="background:#232a36;border-color:#3a4352;color:#fff"></label><button class="btn s" style="margin-top:8px;color:#fff">Subscribe</button></form></div>
+ </div>
+ <p class="sm" style="margin-top:32px;border-top:1px solid #3a4352;padding-top:16px">© 2026 AXIS Tech Innovations · axistechinnovations.co.ke · <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#returns">Returns</a></p>
+</div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Cart and quote">
+ <header><div class="chips"><button class="chip" id="tCart" aria-pressed="true">Cart</button><button class="chip" id="tQuote" aria-pressed="false">Quote basket</button></div><button class="x" id="closeD" aria-label="Close">×</button></header>
+ <div class="body" id="dBody"></div>
+ <footer id="dFoot"></footer>
+</aside>
+<dialog id="dlg"><div class="dlg" style="position:relative"><button class="x" id="closeDlg" aria-label="Close">×</button><div id="dlgBody"></div></div></dialog>
+<div class="cmpbar" id="cmpbar" hidden><span id="cmpTxt"></span><button class="btn s p" id="cmpGo">Compare</button><button class="btn s" id="cmpClr" style="color:#fff">Clear</button></div>
+<div class="toast" id="toast" hidden role="status"></div>
+<a class="wa" href="https://wa.me/254723012682" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 48 48" class="ic" style="stroke:#fff"><path d="M24 6a17 17 0 0 0-14.7 25.6L7 41l9.6-2.3A17 17 0 1 0 24 6z"/><path d="M17 17c0 8 6 14 14 14l2-4-4-2-2 2c-3-1-5-3-6-6l2-2-2-4z" style="fill:#fff;stroke:none"/></svg></a>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const ksh=n=>'KES '+Math.round(n).toLocaleString('en-KE');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={get(k,d){try{const v=localStorage.getItem('axis.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('axis.'+k,JSON.stringify(v))}catch(e){}}};
+/* ===== SETTINGS: fill these in before launch ===== */
+const CONFIG={
+ wa:'254723012682',                       // WhatsApp number, international format
+ email:'info@axistechinnovations.co.ke',  // where orders and messages go
+ till:'',      // Lipa na M-Pesa Buy Goods till number, e.g. '123456'
+ paybill:'',   // or Paybill business number
+ form:''       // form endpoint, e.g. https://formspree.io/f/xxxxxxx (delivers orders and messages to the email above)
+};
+const WA=CONFIG.wa;
+async function sendForm(subject,text,reply){if(!CONFIG.form)return false;try{const r=await fetch(CONFIG.form,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,subject,message:text,email:reply||undefined})});return r.ok}catch(e){return false}}
+const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const I={
+laptop:'<rect x="8" y="9" width="32" height="22" rx="3" class="t"/><path d="M3 35h42l-2 4a2 2 0 0 1-1.8 1.1H6.8A2 2 0 0 1 5 39z"/><path d="M14 16h12M14 22h8" class="a"/>',
+desktop:'<rect x="3" y="7" width="30" height="21" rx="3" class="t"/><path d="M12 37h12M18 28v9"/><rect x="36" y="7" width="9" height="31" rx="2"/><path d="M38.5 13h4" class="a"/><circle cx="40.5" cy="32" r="1.6" class="f"/>',
+monitor:'<rect x="4" y="6" width="40" height="27" rx="3" class="t"/><path d="M17 42h14M24 33v9"/><path d="M11 26l7-7 5 4 9-9 5 4" class="a"/>',
+printer:'<path d="M13 17V7a2 2 0 0 1 2-2h18a2 2 0 0 1 2 2v10"/><rect x="4" y="17" width="40" height="17" rx="3" class="t"/><path d="M13 28h22v14H13z" class="w"/><circle cx="37" cy="23" r="1.7" class="f"/><path d="M18 34h12M18 38h8" class="a"/>',
+router:'<rect x="4" y="27" width="40" height="13" rx="3" class="t"/><path d="M12 27l-2-11M36 27l2-11M30 33.5h8"/><circle cx="12" cy="33.5" r="1.6" class="f"/><circle cx="18" cy="33.5" r="1.6" class="f"/><path d="M19 15a7 7 0 0 1 10 0M15 10.5a13 13 0 0 1 18 0" class="a"/>',
+switch:'<rect x="3" y="14" width="42" height="20" rx="3" class="t"/><path d="M8 20h4v5H8zM15 20h4v5h-4zM22 20h4v5h-4zM29 20h4v5h-4z" class="w"/><circle cx="39.5" cy="22.5" r="1.7" class="f"/><path d="M8 29.5h25" class="a"/>',
+camera:'<path d="M6 11l28 7-3 10-28-7z" class="t"/><path d="M17 26l-2.5 8H7M7 30v9"/><circle cx="27" cy="20.5" r="2.4" class="f"/><path d="M37 15l7-3M38 22l7 1" class="a"/>',
+ups:'<rect x="11" y="4" width="26" height="40" rx="4" class="t"/><path d="M26 11l-7 11h7l-6 11" class="a"/><path d="M17 38h14"/>',
+pos:'<rect x="11" y="3" width="26" height="42" rx="4" class="t"/><rect x="15" y="8" width="18" height="13" rx="2" class="w"/><path d="M17 27h2M23 27h2M29 27h2M17 32h2M23 32h2M29 32h2M17 38h14" class="a"/>',
+software:'<rect x="4" y="7" width="40" height="34" rx="3" class="t"/><path d="M4 15h40"/><circle cx="9" cy="11" r="1.3" class="f"/><circle cx="13.5" cy="11" r="1.3" class="f"/><path d="M19 22l-5 6 5 6M29 22l5 6-5 6" class="a"/>',
+storage:'<rect x="7" y="6" width="34" height="36" rx="4" class="t"/><circle cx="24" cy="21" r="9" class="w"/><circle cx="24" cy="21" r="2.4" class="f"/><path d="M13 36h8" class="a"/><circle cx="35" cy="36" r="1.6" class="f"/>',
+accessory:'<rect x="2" y="19" width="31" height="16" rx="3" class="t"/><path d="M6 24h2M11 24h2M16 24h2M21 24h2M26 24h2M9 30h17" class="a"/><rect x="36" y="16" width="10" height="19" rx="5" class="t"/><path d="M41 16v6"/>',
+lock:'<rect x="9" y="20" width="30" height="23" rx="4" class="t"/><path d="M16 20v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="30" r="2.8" class="f"/><path d="M24 33v4" class="a"/>',
+cloud:'<path d="M14 37a9 9 0 0 1-1.6-17.8A12 12 0 0 1 35 17.5 9.8 9.8 0 0 1 35 37z" class="t"/><path d="M24 21v11M19.5 27.5 24 32l4.5-4.5" class="a"/>',
+wrench:'<path d="M31 5a10 10 0 0 0-9 13L7 33a4 4 0 0 0 6 6l15-15a10 10 0 0 0 13-9l-6 2-5-5z" class="t"/><circle cx="10" cy="36" r="1.6" class="f"/><path d="M33 17l-4-4" class="a"/>',
+building:'<path d="M7 43V9a2 2 0 0 1 2-2h17a2 2 0 0 1 2 2v34z" class="t"/><path d="M28 18h11a2 2 0 0 1 2 2v23M3 43h42M15 43v-7h6v7"/><path d="M13 14h3M20 14h3M13 21h3M20 21h3M13 28h3M20 28h3M32 25h4M32 32h4" class="a"/>',
+book:'<path d="M4 9h14a6 6 0 0 1 6 6v28a4 4 0 0 0-4-4H4z" class="t"/><path d="M44 9H30a6 6 0 0 0-6 6v28a4 4 0 0 1 4-4h16z" class="t"/><path d="M9 17h9M9 23h7M30 17h9M30 23h7" class="a"/>',
+chat:'<path d="M7 8h34a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H21l-9 8v-8H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z" class="t"/><path d="M13 17h22M13 24h13" class="a"/>',
+code:'<rect x="3" y="7" width="42" height="34" rx="4" class="t"/><path d="M17 17l-7 7 7 7M31 17l7 7-7 7"/><path d="M27 14l-6 20" class="a"/>',
+wifi:'<circle cx="24" cy="26" r="19" class="t" style="stroke:none"/><path d="M7 20a25 25 0 0 1 34 0M12.5 26.5a16.5 16.5 0 0 1 23 0M18 33a8 8 0 0 1 12 0"/><circle cx="24" cy="39" r="3" class="f"/>',
+shield:'<path d="M24 4l17 6v12c0 11-7 19-17 22C14 41 7 33 7 22V10z" class="t"/><path d="M16 24l6 6 10-12" class="a"/>',
+cart:'<path d="M14 15h31l-5 17H17z" class="t"/><path d="M3 7h7l6 25h23"/><circle cx="19" cy="40" r="3" class="f"/><circle cx="36" cy="40" r="3" class="f"/>'};
+const PAL=['#1f5fd6','#0e9488','#e2700a','#5b4bd6','#15803d','#d6336c'];const cv=i=>`style="--c:${PAL[i%PAL.length]}"`;
+const ic=k=>'<svg viewBox="0 0 48 48" class="ic" aria-hidden="true">'+(I[k]||I.software)+'</svg>';
+
+/* ---------- data (placeholders) ---------- */
+const cats=[['all','All products'],['laptops','Laptops'],['desktops','Desktops & monitors'],['printers','Printers'],['pos','POS hardware'],['network','Networking'],['security','CCTV & access'],['power','Power & UPS'],['storage','Storage'],['software','Software'],['acc','Accessories']];
+const P=[
+{id:1,n:'14" business laptop, Core i5, 8GB RAM, 512GB SSD',c:'laptops',k:'laptop',p:74999,w:82000,s:12,wa:12,sp:{Processor:'Intel Core i5 (13th gen)',Memory:'8GB DDR4',Storage:'512GB NVMe SSD',Display:'14" Full HD',OS:'Windows 11 Pro'}},
+{id:2,n:'15.6" performance laptop, Core i7, 16GB RAM, 1TB SSD',c:'laptops',k:'laptop',p:118500,w:0,s:5,wa:24,sp:{Processor:'Intel Core i7 (13th gen)',Memory:'16GB DDR5',Storage:'1TB NVMe SSD',Display:'15.6" Full HD',OS:'Windows 11 Pro'}},
+{id:3,n:'Refurbished 14" ultrabook, Core i5, 8GB, 256GB SSD',c:'laptops',k:'laptop',p:38000,w:45000,s:3,wa:6,r:1,sp:{Processor:'Intel Core i5 (8th gen)',Memory:'8GB',Storage:'256GB SSD',Display:'14" Full HD',OS:'Windows 11 Pro'}},
+{id:4,n:'Student laptop, Celeron, 4GB RAM, 128GB',c:'laptops',k:'laptop',p:32500,w:0,s:20,wa:12,sp:{Processor:'Intel Celeron N-series',Memory:'4GB',Storage:'128GB eMMC',Display:'14" HD',OS:'Windows 11 Home'}},
+{id:5,n:'Office desktop, Core i3, 8GB, with 21.5" monitor',c:'desktops',k:'desktop',p:52000,w:56500,s:9,wa:12,sp:{Processor:'Intel Core i3',Memory:'8GB',Storage:'256GB SSD',Display:'21.5" Full HD',OS:'Windows 11 Pro'}},
+{id:6,n:'Workstation, Core i7, 32GB, 1TB SSD',c:'desktops',k:'desktop',p:145000,w:0,s:2,wa:36,sp:{Processor:'Intel Core i7',Memory:'32GB',Storage:'1TB NVMe SSD',Graphics:'Dedicated 8GB',OS:'Windows 11 Pro'}},
+{id:7,n:'24" IPS monitor, Full HD, HDMI',c:'desktops',k:'monitor',p:18500,w:21000,s:15,wa:12,sp:{Display:'24" IPS, 75Hz',Resolution:'1920×1080',Ports:'HDMI, VGA'}},
+{id:8,n:'27" QHD monitor, USB-C',c:'desktops',k:'monitor',p:34000,w:0,s:6,wa:24,sp:{Display:'27" IPS',Resolution:'2560×1440',Ports:'USB-C, HDMI, DisplayPort'}},
+{id:9,n:'Mono laser printer, Wi-Fi, duplex',c:'printers',k:'printer',p:23500,w:26000,s:8,wa:12,sp:{Type:'Mono laser',Speed:'30 pages/min',Connectivity:'Wi-Fi, USB, Ethernet'}},
+{id:10,n:'Colour ink tank printer, print/scan/copy',c:'printers',k:'printer',p:29900,w:0,s:11,wa:12,sp:{Type:'Colour ink tank',Functions:'Print, scan, copy',Connectivity:'Wi-Fi, USB'}},
+{id:11,n:'80mm thermal receipt printer',c:'pos',k:'printer',p:8900,w:9800,s:25,wa:12,sp:{Type:'Thermal',Width:'80mm',Connectivity:'USB, Ethernet'}},
+{id:12,n:'Android POS terminal with built-in printer',c:'pos',k:'pos',p:38500,w:0,s:7,wa:12,sp:{Screen:'5.5" touch',Printer:'58mm built-in',Connectivity:'4G, Wi-Fi, Bluetooth'}},
+{id:13,n:'Barcode scanner, 1D/2D, USB',c:'pos',k:'pos',p:4800,w:5500,s:30,wa:12,sp:{Type:'1D and 2D (QR)',Connectivity:'USB'}},
+{id:14,n:'Cash drawer, 5 notes / 8 coins',c:'pos',k:'storage',p:6500,w:0,s:14,wa:12,sp:{Compartments:'5 notes, 8 coins',Opens:'From receipt printer'}},
+{id:15,n:'Wi-Fi 6 ceiling access point',c:'network',k:'wifi',p:14500,w:16900,s:18,wa:24,sp:{Standard:'Wi-Fi 6 (802.11ax)',Users:'Up to 100',Power:'PoE'}},
+{id:16,n:'24-port gigabit managed switch',c:'network',k:'switch',p:28000,w:0,s:6,wa:36,sp:{Ports:'24 × 1Gb + 4 SFP',Management:'Web / CLI'}},
+{id:17,n:'8-port PoE switch',c:'network',k:'switch',p:11800,w:13500,s:10,wa:24,sp:{Ports:'8 × PoE + 2 uplink',Budget:'120W'}},
+{id:18,n:'Business firewall, up to 50 users',c:'network',k:'shield',p:62000,w:0,s:3,wa:12,sp:{Users:'Up to 50',Features:'VPN, web filtering, dual WAN',Licence:'1 year security included'}},
+{id:19,n:'Dual-WAN load-balancing router',c:'network',k:'router',p:15900,w:0,s:9,wa:12,sp:{WAN:'2 ports, failover',VPN:'IPsec, OpenVPN'}},
+{id:20,n:'Cat6 network cable, 305m box',c:'network',k:'accessory',p:17500,w:19500,s:22,wa:0,sp:{Type:'Cat6 UTP, solid copper',Length:'305m'}},
+{id:21,n:'4-camera CCTV kit, 4MP, with NVR and 1TB',c:'security',k:'camera',p:46000,w:52000,s:4,wa:12,sp:{Cameras:'4 × 4MP IP, night vision',Recorder:'8-channel NVR, 1TB',Viewing:'Mobile app'}},
+{id:22,n:'4MP outdoor IP bullet camera',c:'security',k:'camera',p:7800,w:0,s:40,wa:12,sp:{Resolution:'4MP',Rating:'IP67 outdoor',Power:'PoE'}},
+{id:23,n:'Biometric access control terminal',c:'security',k:'lock',p:18900,w:0,s:5,wa:12,sp:{Methods:'Fingerprint, card, PIN',Users:'3,000'}},
+{id:24,n:'1.5kVA line-interactive UPS',c:'power',k:'ups',p:16500,w:18200,s:16,wa:12,sp:{Capacity:'1500VA / 900W',Backup:'About 15 min for one PC'}},
+{id:25,n:'3kVA online UPS for servers',c:'power',k:'ups',p:68000,w:0,s:2,wa:24,sp:{Capacity:'3000VA / 2700W',Type:'Online double conversion'}},
+{id:26,n:'1TB portable SSD',c:'storage',k:'storage',p:13500,w:15000,s:12,wa:36,sp:{Capacity:'1TB',Interface:'USB-C 10Gbps'}},
+{id:27,n:'2-bay NAS for office backups',c:'storage',k:'storage',p:36000,w:0,s:4,wa:24,sp:{Bays:'2 (drives sold separately)',Features:'Backup, file sharing, remote access'}},
+{id:28,n:'Office productivity suite, business, 1 user / year',c:'software',k:'software',p:21000,w:0,s:99,wa:0,sp:{Licence:'Annual subscription',Includes:'Email, documents, cloud storage'}},
+{id:29,n:'Endpoint antivirus, 1 device / year',c:'software',k:'shield',p:2800,w:3500,s:99,wa:0,sp:{Licence:'Annual',Platforms:'Windows, macOS, Android'}},
+{id:30,n:'Accounting software, single user licence',c:'software',k:'software',p:45000,w:0,s:99,wa:0,sp:{Licence:'Perpetual, single user',Includes:'Setup and 1 training session'}},
+{id:31,n:'AXIS POS software, per till / year',c:'software',k:'pos',p:18000,w:0,s:99,wa:0,sp:{Licence:'Annual per till',Includes:'Inventory, M-Pesa, eTIMS invoices'}},
+{id:32,n:'Wireless keyboard and mouse set',c:'acc',k:'accessory',p:2950,w:3400,s:50,wa:6,sp:{Connection:'2.4GHz USB receiver',Layout:'UK/US QWERTY'}}];
+const zones=[['Nairobi CBD',300,'Same day if ordered by 2 pm'],['Nairobi & environs',500,'Same or next working day'],['Mombasa',900,'1 to 2 working days'],['Kisumu, Nakuru, Eldoret',800,'1 to 2 working days'],['Other towns',1200,'2 to 4 working days'],['Pick up at AXIS office',0,'Ready in about 2 hours']];
+const FREE=50000;
+const services=[['Business software','solutions','software','Accounting, ERP, POS, payroll and sector systems, set up and supported.'],['Custom development','development','code','Websites, apps and systems built around how you work.'],['IT shop','shop','cart','Laptops, printers, networking, CCTV and licences, delivered.'],['Repair & maintenance','repair','wrench','Workshop and on-site repairs, plus plans that prevent breakdowns.'],['Networking & security','networking','shield','Cabling, Wi-Fi, firewalls, CCTV and access control.'],['Industries','industries','building','What we set up for retail, schools, clinics, hotels and more.']];
+const steps=[['Listen','A call or visit to understand the problem and budget.'],['Propose','A written quote with options. Nothing starts until you approve.'],['Deliver','We supply, install, configure or build.'],['Train','Your team learns the system, with simple guides.'],['Support','Help desk, maintenance and upgrades when you need them.']];
+const devSteps=[['Discover','Workshop on goals, users and processes.'],['Design','Clickable screens you approve.'],['Build','Two-week sprints with demos.'],['Launch','Testing, data migration, go-live.'],['Support','Fixes, hosting and new features.']];
+const why=[['One point of contact','Hardware, software and support under one agreement.'],['Kenyan payments & tax','M-Pesa, bank and KRA eTIMS integrations as standard.'],['Prices up front','KES prices including VAT, and written quotes before work.'],['Help after the sale','Warranty handling, repairs and maintenance plans.']];
+const inds=[
+{n:'Retail & supermarkets',k:'cart',pain:'Stock that disappears, slow tills, end-of-day cash that doesn\'t match.',sol:['POS with stock control','M-Pesa till integration','eTIMS invoicing','CCTV over tills'],b:[['POS software (per till, yearly)',18000],['Android POS terminal',38500],['Receipt printer',8900],['Barcode scanner',4800],['Cash drawer',6500],['CCTV 4-camera kit',46000],['Setup, training and eTIMS link',25000]]},
+{n:'Schools',k:'book',pain:'Fee balances on paper, report cards by hand, a computer lab that won\'t stay working.',sol:['School management system','Fee collection by M-Pesa','Computer lab setup','Campus Wi-Fi'],b:[['School management system (yearly)',60000],['Computer lab, 10 desktops',520000],['Campus Wi-Fi, 4 access points',58000],['Lab UPS 3kVA',68000],['Installation and training',40000]]},
+{n:'Hospitals & clinics',k:'shield',pain:'Patient files that go missing, billing errors, no backup if a computer dies.',sol:['Patient records and billing','Pharmacy stock','Secure backups','Reception and consult PCs'],b:[['Clinic management system (yearly)',85000],['Reception desktops × 3',156000],['NAS backup',36000],['Business firewall',62000],['Setup and data migration',45000]]},
+{n:'Hotels & restaurants',k:'building',pain:'Orders lost between floor and kitchen, guest Wi-Fi complaints, stock leakage at the bar.',sol:['Restaurant POS with kitchen printing','Guest Wi-Fi with vouchers','Stock and recipe costing','CCTV'],b:[['Restaurant POS software (2 tills)',36000],['POS terminals × 2',77000],['Kitchen printer',8900],['Guest Wi-Fi, 3 access points',43500],['CCTV 4-camera kit',46000],['Setup and training',30000]]},
+{n:'Manufacturing',k:'switch',pain:'Production and stores on spreadsheets, power cuts that corrupt data.',sol:['ERP for stores, production and sales','Industrial-grade networking','Server UPS','Access control'],b:[['ERP implementation (starting)',450000],['Managed switch',28000],['Server UPS 3kVA',68000],['Access control, 2 doors',37800],['Cabling (per 10 points)',30000]]},
+{n:'Logistics & transport',k:'router',pain:'No live view of trucks or deliveries, paper waybills, disputes on proof of delivery.',sol:['Fleet and delivery tracking','Driver mobile app','Customer portal','Dual-WAN office internet'],b:[['Logistics system (starting)',350000],['Driver app (Android)',180000],['Dual-WAN router',15900],['Office laptops × 3',224997]]},
+{n:'SACCOs & microfinance',k:'lock',pain:'Member records spread across files, slow loan processing, audit worries.',sol:['Core SACCO / loan system','Member M-Pesa deposits','Firewall and backups','Staff security training'],b:[['SACCO system (starting)',400000],['Business firewall',62000],['NAS backup',36000],['Security awareness training',35000]]},
+{n:'NGOs & non-profits',k:'cloud',pain:'Field teams without reliable tools, donor reports pulled together by hand.',sol:['Cloud email and file sharing','Grant and project tracking','Field laptops','Data collection apps'],b:[['Productivity suite, 10 users (yearly)',210000],['Field laptops × 5',374995],['Data collection app setup',60000],['Antivirus, 10 devices',28000]]},
+{n:'Professional firms',k:'chat',pain:'Client files on personal laptops, missed deadlines, nothing backed up.',sol:['Practice and task tracking','Secure file server','Microsoft-style email setup','Managed IT support'],b:[['Task and client tracking system',120000],['NAS backup',36000],['Productivity suite, 5 users (yearly)',105000],['Managed support (yearly)',180000]]},
+{n:'Real estate & property',k:'building',pain:'Rent tracked in notebooks, tenants paying to the wrong account, gate security gaps.',sol:['Property and rent management','M-Pesa paybill reconciliation','Gate CCTV and access control','Tenant portal'],b:[['Property management system (yearly)',90000],['CCTV 4-camera kit',46000],['Access control terminal',18900],['Setup and data import',30000]]}];
+const sols=[['Accounting & ERP','software','Odoo ERP and accounting systems for books, invoicing, stores, purchasing and reports, with KRA eTIMS invoicing.',['Chart of accounts set up for Kenyan tax','Bank and M-Pesa reconciliation','Multi-branch stock']],['Point of sale & inventory','pos','Fast tills for shops, pharmacies, hardware stores and restaurants.',['M-Pesa and card payments','Barcode and weighing scales','Offline mode when the internet drops']],['HR & payroll','building','Payslips, statutory deductions and leave in one place.',['PAYE, NSSF, SHIF and housing levy','Staff self-service','Bank and M-Pesa salary files']],['School management','book','Admissions, fees, exams, report cards and parent SMS.',['Fee payments by M-Pesa','Report cards in minutes','Parent portal and SMS']],['Clinic & hospital systems','shield','Patient records, billing, pharmacy and insurance claims.',['Triage to discharge workflow','Pharmacy stock alerts','Role-based access']],['Cloud, email & backup','cloud','Business email, shared files and automatic offsite backups.',['Your domain on email','Shared drives and permissions','Daily backups you can restore']]];
+const devs=[['Company websites','code','Fast, mobile-first sites that show up on Google and turn visitors into enquiries.'],['Online shops','cart','Catalogue, cart, M-Pesa and card checkout, delivery zones and order tracking.'],['Mobile apps','pos','Android and iOS apps for customers, field staff or drivers.'],['Custom business systems','software','Portals, dashboards and workflows built around your process.'],['Integrations','router','M-Pesa Daraja, KRA eTIMS, bank APIs, SMS and WhatsApp messaging.'],['Hosting & domains','cloud','.co.ke domains, secure hosting, SSL and monitoring.']];
+const estTypes=[['Company website',3,80000],['Online shop',6,250000],['Web system or portal',10,600000],['Mobile app (Android & iOS)',12,900000],['Integration only',3,120000]];
+const estFeat=[['M-Pesa payments',1,60000],['User accounts and logins',1,80000],['Admin dashboard',2,150000],['KRA eTIMS invoicing',1,90000],['SMS / WhatsApp notifications',.5,40000],['Reports and analytics',1.5,120000],['Swahili and English',1,50000],['Works offline',2,150000]];
+const stack=[['Web','HTML, React, Next.js, WordPress, Laravel'],['Mobile','Flutter, React Native, Kotlin'],['Business systems','Odoo, ERPNext, custom Python and PHP'],['Data','PostgreSQL, MySQL, Power BI'],['Cloud','AWS, Google Cloud, Microsoft 365, cPanel'],['Payments & messaging','M-Pesa Daraja, Pesapal, card gateways, SMS APIs']];
+const repairs=[['Laptop screen replacement','1 to 3 days',6500],['Laptop keyboard or battery','Same day to 2 days',3500],['Windows reinstall with data backup','Same day',2500],['Virus and malware removal','Same day',2000],['Motherboard and chip-level repair','3 to 7 days',5000],['Data recovery','2 to 5 days',8000],['Printer service and repair','1 to 3 days',2500],['UPS battery replacement','Same day',4500],['Server health check (on site)','Half day',15000],['Diagnosis','Within 24 hours',1000]];
+const plans=[['Essential',1200,['Quarterly on-site check','Remote help desk, weekdays','Updates and antivirus checks','Asset register']],['Business',2200,['Monthly on-site visit','4-hour response target','Patch and backup monitoring','Loan laptop during repairs'],1],['Premium',3800,['Weekly visits or a resident technician','24/7 monitoring and alerts','Quarterly security review','Priority parts and repairs']]];
+const nets=[['Structured cabling','switch','Cat6 and fibre, neatly labelled racks, tested and certified points.'],['Office & campus Wi-Fi','wifi','Coverage surveys, ceiling access points and guest networks.'],['Firewalls & VPN','shield','Block threats, filter the web and connect branches securely.'],['CCTV surveillance','camera','IP cameras, recorders and phone viewing, with night vision.'],['Access control & time attendance','lock','Fingerprint and card doors linked to staff attendance.'],['Security audits & backup','cloud','Find weak spots, fix them and make sure backups really restore.']];
+const audit=['Every computer has antivirus that updates automatically','Staff use their own logins, not shared passwords','Important data is backed up daily, with one copy offsite','You have tested restoring a backup in the last 6 months','Windows and software updates install automatically','Your office Wi-Fi password is not given to visitors','A firewall sits between your network and the internet','Staff know how to spot phishing and fake M-Pesa messages','Email and key accounts use two-step verification','Former employees lose access on their last day'];
+const guides=[
+{t:'Choosing an office laptop: the specs that matter',g:'Hardware',m:4,s:'Processor, memory and storage explained in plain terms, and where it\'s safe to save money.',b:'For typical office work (email, documents, accounting software and video calls), an Intel Core i5 or AMD Ryzen 5 with 8GB of memory and an SSD is the sweet spot. Choose 16GB if your team keeps many browser tabs open or uses design tools. Always pick an SSD over a hard drive: it is the single biggest speed difference users notice. Check the warranty length and whether it is handled locally, and budget for a laptop bag and a surge-protected power strip.'},
+{t:'Getting your till ready for KRA eTIMS',g:'Software',m:5,s:'What eTIMS means for your POS and invoicing, and the questions to ask your software supplier.',b:'KRA\'s electronic Tax Invoice Management System (eTIMS) requires many businesses to issue invoices that are transmitted to KRA. If you use a POS or accounting system, ask your supplier whether it integrates with eTIMS directly, whether it works when the internet drops, and how credit notes are handled. Confirm your own obligations on the KRA website or with your tax adviser, as rules and deadlines change.'},
+{t:'The 3-2-1 backup rule for small businesses',g:'Security',m:3,s:'Three copies, two types of storage, one offsite. Here\'s how to do it on a small budget.',b:'Keep three copies of important data: the original plus two backups. Store them on two different kinds of storage, such as a NAS in the office and a cloud service. Keep one copy offsite so a fire or theft cannot take everything. Most importantly, test a restore every few months: a backup you have never restored is only a hope.'},
+{t:'Access points or Wi-Fi extenders?',g:'Networking',m:4,s:'Why extenders often make office Wi-Fi worse, and what to install instead.',b:'Extenders repeat a weak signal, which halves speed and causes drop-outs. Ceiling-mounted access points connected by cable give each area a strong signal and let devices move between them smoothly. Plan roughly one access point per 20 to 30 active users or per large open area, and run cables to each one. A short site survey shows where signal is blocked by walls and steel.'},
+{t:'How preventive maintenance cuts downtime',g:'Repair',m:3,s:'Dust, failing batteries and full disks cause most breakdowns. A simple routine catches them early.',b:'Most hardware failures give warnings first: fans clogged with dust, swollen batteries, disks running out of space or reporting errors, and UPS batteries that no longer hold charge. A quarterly check that cleans machines, applies updates, tests backups and reads disk health catches these before they stop work. Keep an asset register so you know the age and warranty of every device.'},
+{t:'Sizing a UPS: VA, watts and runtime',g:'Hardware',m:4,s:'How to pick a UPS that actually keeps your PCs and network running through a power cut.',b:'Add up the watts of everything you will plug in, then choose a UPS whose watt rating is at least 25% higher. VA ratings look bigger than watts, so compare watts. Runtime drops as load rises, so a UPS at half load runs much longer than one at full load. Servers and network racks deserve an online UPS, which protects against unstable power as well as outages.'},
+{t:'Spotting phishing and fake M-Pesa messages at work',g:'Security',m:3,s:'The tricks scammers use on Kenyan businesses, and a two-minute habit that stops most of them.',b:'Common scams include fake M-Pesa confirmation SMS sent to cashiers, emails asking to change a supplier\'s bank details, and messages pretending to be from the boss asking for urgent payments. Train staff to check payments in the actual M-Pesa statement or till app, and to confirm any change of bank details by calling a known number, never one in the message.'},
+{t:'Writing a brief for a custom system',g:'Development',m:5,s:'A one-page template that gets you accurate quotes and a better system.',b:'Describe who will use the system, the three tasks they do most, what they use today and what goes wrong. List the reports you need, the systems it must connect to (M-Pesa, eTIMS, bank, SMS) and your deadline and budget range. Attach sample documents such as invoices or forms. A clear brief lets developers quote accurately and avoids paying for features nobody uses.'}];
+const faqs=[['Do you deliver outside Nairobi?','Yes. We deliver countrywide through courier partners, and our technicians travel for installations. Delivery costs and times are shown at checkout. [Confirm zones and fees.]'],['Can I pay with M-Pesa?','Yes. M-Pesa, Visa, Mastercard, bank transfer and LPOs for approved business customers. [Confirm Paybill/Till number.]'],['Do products come with warranty?','New products carry the manufacturer\'s warranty, shown on each product. We handle warranty claims for you.'],['Can I get an invoice with my KRA PIN?','Yes. Enter your company name and KRA PIN at checkout or on a quote, and we issue an eTIMS invoice.'],['Do you offer on-site support?','Yes, in Nairobi and other towns by arrangement, and under our maintenance plans.'],['How long does a custom system take?','A simple website takes about 3 weeks. Business systems usually take 2 to 4 months, depending on scope. Try the project estimator for a rough guide.'],['Is installation included when I buy hardware?','Basic setup is included for computers. Network, CCTV and POS installations are quoted separately.'],['Do you buy or trade in old equipment?','[AXIS to confirm whether trade-ins are offered.]']];
+const projects=[
+{t:'Jenzi 360',c:'ERP',k:'building',st:'Live',d:'Construction management software for subcontractor payments. Contractors award work, verify claims on site, certify and pay, with a payment record that cannot be edited.'},
+{t:'LogisPro ERP',c:'ERP',k:'router',st:'In development',d:'Port clearing and logistics system shared by three clearing companies. A guided seven-step pipeline takes each shipment from vessel arrival at Mombasa to delivery and container return, with fleet, trip costs, invoicing and reports built in.',x:'Flutter Web, Node.js, PostgreSQL'},
+{t:'Taaluma Hub',c:'Education',k:'book',st:'In development',d:'A complete school management system for Kenya\'s CBC curriculum, from admissions to accounts in one app: students, teachers, parents, exams, accounts, HR, registers and library.',x:'Flutter, Node.js, PostgreSQL'},
+{t:'Odoo ERP implementations',c:'ERP',k:'software',st:'Delivered',d:'Odoo for spare parts businesses, point of sale rollouts, a migration from Odoo 12 Enterprise to Odoo 17, and property management on Odoo 18 Enterprise.'},
+{t:'Uzaduka POS',c:'Point of sale',k:'pos',d:'A point-of-sale system for fast checkout, stock control and daily sales reports.'},
+{t:'FikaSokoni',c:'Marketing',k:'chat',d:'Marketing software that helps businesses reach customers and promote their products.'},
+{t:'MGA Reporting',c:'Business apps',k:'chat',st:'Delivered',d:'Task management and accountability system for an accounting firm. Tasks are assigned, tracked and signed off, nothing can be deleted, and management gets company-wide reports.',x:'Flutter Web, Node.js, PostgreSQL'},
+{t:'HeadHunted',c:'Business apps',k:'code',st:'Live',d:'Paste a job description and get a tailored CV, cover letter and intro email, plus a fit report that lists deal-breakers first. Tracks every application through to an offer.'},
+{t:'Upforge',c:'ERP',k:'software',st:'In development',d:'Upgrades custom Odoo modules to newer Odoo versions and keeps the upgraded code in step as the source changes.'},
+{t:'SafeKids Ride',c:'Mobile apps',k:'pos',st:'In development',d:'School transport service where guardians book and follow every ride, drivers are verified, and no ride starts until the driver confirms the right child with a PIN.'}];
+const team=[['Managing Director','Strategy and client partnerships'],['Head of Software','Business systems and development'],['Network & Security Lead','Infrastructure, CCTV and security'],['Service Manager','Repairs, maintenance and help desk'],['Sales & Shop','Product advice, orders and delivery']];
+const values=[['Honest advice','We recommend what you need, not the most expensive option.'],['Done properly','Neat installations, tested work and documentation at handover.'],['Fast response','Clear response times and updates until the job is closed.'],['Local knowledge','Built for Kenyan payments, tax rules and business realities.']];
+const tillItems=[['Bread 400g',65],['Milk 500ml',60],['Sugar 1kg',180],['Rice 2kg',320],['Cooking oil 1L',350],['Soda 500ml',80],['Eggs (tray)',450],['Tea leaves 250g',140],['Soap bar',110]];
+
+/* ---------- state ---------- */
+let cart=st.get('cart',{}),quote=st.get('quote',[]),wish=st.get('wish',[]),recent=st.get('recent',[]),zone=st.get('zone',0),cmp=[];
+if(!zones[zone])zone=0;
+const byId=id=>P.find(p=>p.id===id);
+const save=()=>{st.set('cart',cart);st.set('quote',quote);st.set('wish',wish);st.set('recent',recent);st.set('zone',zone)};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>e.hidden=true,2600)};
+
+/* ---------- router ---------- */
+const pages=$$('[data-page]').map(s=>s.dataset.page);
+const titles={home:'AXIS Tech Innovations',about:'About & projects',solutions:'Solutions',development:'Development',shop:'Shop',repair:'Repair & maintenance',networking:'Networking & security',industries:'Industries',resources:'Resources',contact:'Contact us',privacy:'Privacy policy',terms:'Terms of sale',returns:'Returns & refunds'};
+function route(){const h=location.hash.slice(1);const p=pages.includes(h)?h:'home';$$('[data-page]').forEach(s=>s.hidden=s.dataset.page!==p);$$('#nav a').forEach(a=>{const on=a.getAttribute('href')==='#'+p;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.title=p==='home'?titles.home:titles[p]+' · AXIS Tech Innovations';window.scrollTo(0,0);const on=$('#nav a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'})}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;const el=document.getElementById(g.dataset.go);if(el){const pg=el.closest('[data-page]');if(pg&&pg.hidden){location.hash=pg.dataset.page;setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),30)}else el.scrollIntoView({behavior:'smooth'})}});
+
+/* ---------- hero nodes & home ---------- */
+$$('[data-node]').forEach(g=>{g.innerHTML='<circle cx="24" cy="24" r="30" fill="#fff" stroke="#0b1f5c" stroke-width="2.5"/><g fill="none" stroke="#0b1f5c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">'+I[g.dataset.node].replace(/class="a"/g,'stroke="#ff8a00"').replace(/class="f"/g,'fill="#ff8a00" stroke="none"').replace(/class="t"/g,'fill="#d6e4ff"').replace(/class="w"/g,'fill="#ffffff"')+'</g>'});
+$('#svcTiles').innerHTML=services.map((s,i)=>`<a class="tile" ${cv(i)} href="#${s[1]}"><span class="ico">${ic(s[2])}</span><h3>${s[0]}</h3><span class="mut sm">${s[3]}</span></a>`).join('');
+const stepsH=a=>a.map((s,i)=>`<div><span class="mut sm">Step ${i+1}</span><b>${s[0]}</b><span class="sm">${s[1]}</span></div>`).join('');
+$('#stepsHome').innerHTML=stepsH(steps);$('#stepsDev').innerHTML=stepsH(devSteps);
+$('#whyList').innerHTML=why.map(w=>`<div class="card"><h3>${w[0]}</h3><p class="mut sm" style="margin:0">${w[1]}</p></div>`).join('');
+const projCard=(p,i)=>`<article class="card" ${cv(i)}><div class="ico">${ic(p.k)}</div><span class="tag">${p.c}</span>${p.st?` <span class="tag ${p.st==='Live'?'ok':p.st==='Delivered'?'info':'b'}">${p.st}</span>`:''}<h3 style="margin-top:10px">${p.t}</h3><p class="mut sm" style="margin:0">${p.d}</p>${p.x?`<p class="sm" style="margin:8px 0 0"><b>Built with:</b> ${p.x}</p>`:''}</article>`;
+$('#homeProjects').innerHTML=projects.slice(0,3).map(projCard).join('');
+
+/* finder */
+let fi=0,fOff=new Set();
+function renderFinder(){
+ $('#finderChips').innerHTML=inds.map((d,i)=>`<button class="chip" data-fi="${i}" aria-pressed="${i===fi}">${d.n}</button>`).join('');
+ const d=inds[fi];
+ $('#finderList').innerHTML=`<h3>${d.n}</h3><p class="mut sm">${d.pain}</p>`+d.b.map((b,i)=>`<label class="ck" style="justify-content:space-between"><span style="display:flex;gap:10px;align-items:center"><input type="checkbox" data-fb="${i}" ${fOff.has(i)?'':'checked'}>${b[0]}</span><span class="sm" style="white-space:nowrap">${ksh(b[1])}</span></label>`).join('');
+ renderFinderSum()}
+function renderFinderSum(){
+ const d=inds[fi],sel=d.b.filter((b,i)=>!fOff.has(i)),t=sel.reduce((a,b)=>a+b[1],0);
+ $('#finderSum').innerHTML=`<p class="mut sm" style="margin:0">Estimated budget for ${sel.length} item${sel.length===1?'':'s'}</p><div class="big">${ksh(t*.9)} – ${ksh(t*1.15)}</div><p class="sm mut">Range allows for brand choices and site conditions. A site visit or call gives a firm price.</p><div class="bar" style="margin:14px 0"><i style="width:${Math.min(100,sel.length/d.b.length*100)}%"></i></div><div class="row"><button class="btn p" id="fAdd" ${sel.length?'':'disabled'}>Add to quote</button><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello AXIS, I run a '+d.n.toLowerCase()+' business and I\'m interested in: '+sel.map(b=>b[0]).join(', '))}">Ask on WhatsApp</a></div>`}
+$('#finderChips').addEventListener('click',e=>{const b=e.target.closest('[data-fi]');if(!b)return;fi=+b.dataset.fi;fOff=new Set();renderFinder()});
+$('#finderList').addEventListener('change',e=>{const i=+e.target.dataset.fb;e.target.checked?fOff.delete(i):fOff.add(i);renderFinderSum()});
+$('#finderSum').addEventListener('click',e=>{if(e.target.id!=='fAdd')return;const d=inds[fi];d.b.forEach((b,i)=>{if(!fOff.has(i))addQuote(b[0],d.n,b[1])});toast('Added to your quote basket')});
+
+/* countdown */
+function tick(){const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);let s=Math.floor((m-n)/1000);const h=String(Math.floor(s/3600)).padStart(2,'0');s%=3600;$('#cd').textContent=h+':'+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+tick();setInterval(tick,1000);
+
+/* ---------- shop ---------- */
+const sf={cat:'all',q:'',sort:'pop',max:150000};
+const pct=p=>p.w?Math.round((1-p.p/p.w)*100):0;
+const stockTxt=p=>p.s>=99?'Digital delivery':p.s<=5?`<span class="low">Only ${p.s} left</span>`:`${p.s} in stock`;
+const card=p=>`<article class="pc" ${cv(cats.findIndex(c=>c[0]===p.c)+5)}><button class="wish" data-wish="${p.id}" aria-pressed="${wish.includes(p.id)}" aria-label="Save ${esc(p.n)} to wishlist"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/></svg></button><button class="pimg" data-open="${p.id}" aria-label="View ${esc(p.n)}">${ic(p.k)}${p.w?`<span class="disc">-${pct(p)}%</span>`:''}</button><h3 data-open="${p.id}">${p.n}</h3><div class="price">${ksh(p.p)}${p.w?`<s>${ksh(p.w)}</s>`:''}</div><div class="meta">${p.r?'<span class="tag b">Refurbished</span> ':''}${p.wa?p.wa+'-month warranty · ':''}${stockTxt(p)}</div><div class="act"><button class="btn s p" data-add="${p.id}">Add to cart</button><label class="ck"><input type="checkbox" data-cmp="${p.id}" ${cmp.includes(p.id)?'checked':''}>Compare</label></div></article>`;
+function renderShop(){
+ $('#catChips').innerHTML=cats.map(c=>`<button class="chip" data-cat="${c[0]}" aria-pressed="${sf.cat===c[0]}" style="flex:none">${c[1]}</button>`).join('');
+ const q=sf.q.toLowerCase().trim();
+ let l=P.filter(p=>(sf.cat==='all'||p.c===sf.cat)&&p.p<=sf.max&&(!q||(p.n+' '+Object.values(p.sp).join(' ')).toLowerCase().includes(q))&&(!$('#fStock').checked||p.s>0)&&(!$('#fDeal').checked||p.w)&&(!$('#fRef').checked||p.r)&&(!$('#fWish').checked||wish.includes(p.id)));
+ if(sf.sort==='lo')l.sort((a,b)=>a.p-b.p);if(sf.sort==='hi')l.sort((a,b)=>b.p-a.p);if(sf.sort==='disc')l.sort((a,b)=>pct(b)-pct(a));
+ $('#pcount').textContent=l.length+' product'+(l.length===1?'':'s');
+ $('#pgrid').innerHTML=l.length?l.map(card).join(''):'<p class="mut">No products match. Try clearing a filter, or <a href="#contact">ask us to source it</a>.</p>';
+ $('#maxv').textContent=ksh(sf.max);
+ const r=recent.map(byId).filter(Boolean);$('#recentWrap').hidden=!r.length;$('#recent').innerHTML=r.map(card).join('');
+ $('#softShop').innerHTML=P.filter(p=>p.c==='software').map(card).join('');
+ $('#deals').innerHTML=P.filter(p=>p.w).sort((a,b)=>pct(b)-pct(a)).slice(0,8).map(card).join('');
+ renderCmp()}
+$('#catChips').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){sf.cat=b.dataset.cat;renderShop()}});
+$('#sq').addEventListener('input',e=>{sf.q=e.target.value;renderShop()});
+$('#sort').addEventListener('change',e=>{sf.sort=e.target.value;renderShop()});
+$('#maxp').addEventListener('input',e=>{sf.max=+e.target.value;renderShop()});
+['#fStock','#fDeal','#fRef','#fWish'].forEach(s=>$(s).addEventListener('change',renderShop));
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-add]');if(a){addCart(+a.dataset.add,1);return}
+ const w=e.target.closest('[data-wish]');if(w){const id=+w.dataset.wish;wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];save();renderShop();toast(wish.includes(id)?'Saved to wishlist':'Removed from wishlist');return}
+ const o=e.target.closest('[data-open]');if(o){openProduct(+o.dataset.open)}});
+document.addEventListener('change',e=>{const c=e.target.closest('[data-cmp]');if(!c)return;const id=+c.dataset.cmp;if(c.checked){if(cmp.length>=3){c.checked=false;toast('Compare up to 3 products');return}cmp.push(id)}else cmp=cmp.filter(x=>x!==id);renderShop()});
+function renderCmp(){$('#cmpbar').hidden=cmp.length<1;$('#cmpTxt').textContent=cmp.length+' of 3 selected';$('#cmpGo').disabled=cmp.length<2}
+$('#cmpClr').addEventListener('click',()=>{cmp=[];renderShop()});
+$('#cmpGo').addEventListener('click',()=>{const l=cmp.map(byId),keys=[...new Set(l.flatMap(p=>Object.keys(p.sp)))];
+ openDlg(`<h2>Compare products</h2><div class="scroll"><table><thead><tr><th></th>${l.map(p=>`<th>${p.n}</th>`).join('')}</tr></thead><tbody><tr><td>Price</td>${l.map(p=>`<td><b>${ksh(p.p)}</b></td>`).join('')}</tr><tr><td>Warranty</td>${l.map(p=>`<td>${p.wa?p.wa+' months':'n/a'}</td>`).join('')}</tr>${keys.map(k=>`<tr><td>${k}</td>${l.map(p=>`<td>${p.sp[k]||'–'}</td>`).join('')}</tr>`).join('')}<tr><td></td>${l.map(p=>`<td><button class="btn s p" data-add="${p.id}">Add to cart</button></td>`).join('')}</tr></tbody></table></div>`)});
+function openProduct(id){const p=byId(id);if(!p)return;recent=[id,...recent.filter(x=>x!==id)].slice(0,6);save();const z=zones[zone];
+ openDlg(`<div class="split"><div class="pimg" style="cursor:default">${ic(p.k)}${p.w?`<span class="disc">-${pct(p)}%</span>`:''}</div><div><span class="tag">${cats.find(c=>c[0]===p.c)[1]}</span>${p.r?' <span class="tag b">Refurbished</span>':''}<h2 style="font-size:1.625rem;margin-top:10px">${p.n}</h2><div class="price" style="font-size:1.625rem">${ksh(p.p)}${p.w?`<s>${ksh(p.w)}</s>`:''}</div><p class="sm mut">Price includes 16% VAT · ${stockTxt(p)}</p><table class="sm"><tbody>${Object.entries(p.sp).map(([k,v])=>`<tr><td class="mut">${k}</td><td>${v}</td></tr>`).join('')}<tr><td class="mut">Warranty</td><td>${p.wa?p.wa+' months':'Not applicable'}</td></tr></tbody></table><p class="sm" style="margin-top:12px"><b>Delivery to ${z[0]}:</b> ${z[2]}, ${z[1]&&p.p<FREE?ksh(z[1]):'free'}.</p><div class="row"><div class="qty"><button id="pqm" aria-label="Less">−</button><span id="pqv" style="min-width:28px;text-align:center">1</span><button id="pqp" aria-label="More">+</button></div><button class="btn p" id="pAdd">Add to cart</button></div><div class="row" style="margin-top:10px"><button class="btn s" id="pQuote">Request bulk quote</button><a class="btn s" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello AXIS, is this available? '+p.n+' ('+ksh(p.p)+')')}">Ask on WhatsApp</a></div></div></div>`);
+ let q=1;const u=()=>$('#pqv').textContent=q;$('#pqm').onclick=()=>{q=Math.max(1,q-1);u()};$('#pqp').onclick=()=>{q++;u()};$('#pAdd').onclick=()=>{addCart(id,q);closeDlg()};$('#pQuote').onclick=()=>{addQuote(p.n,'Bulk quote, qty '+q,p.p*q);toast('Added to quote basket')};renderShop()}
+
+/* zone */
+$('#zone').innerHTML=zones.map((z,i)=>`<option value="${i}">${z[0]}</option>`).join('');$('#zone').value=zone;
+function renderZone(){const z=zones[zone];$('#zoneInfo').innerHTML=`<b>Delivering to ${z[0]}</b><br>${z[2]}. ${z[1]?ksh(z[1])+', free over '+ksh(FREE)+'.':'No delivery fee.'}`}
+$('#zone').addEventListener('change',e=>{zone=+e.target.value;save();renderZone();renderDrawer()});
+
+/* ---------- cart & quote drawer ---------- */
+let tab='cart';
+const cartCount=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const subtotal=()=>Object.entries(cart).reduce((a,[id,q])=>a+(byId(+id)?.p||0)*q,0);
+const delFee=()=>{const z=zones[zone];return !z[1]||subtotal()>=FREE?0:z[1]};
+function addCart(id,q){cart[id]=(cart[id]||0)+q;save();renderDrawer();toast('Added to cart: '+byId(id).n)}
+function addQuote(t,d,v){quote.push({t,d,v});save();renderDrawer()}
+function renderDrawer(){
+ $('#cn').textContent=cartCount();$('#qn').textContent=quote.length;$('#cqn').textContent=quote.length;
+ $('#tCart').setAttribute('aria-pressed',tab==='cart');$('#tQuote').setAttribute('aria-pressed',tab==='quote');
+ if(tab==='cart'){const e=Object.entries(cart);
+  $('#dBody').innerHTML=e.length?e.map(([id,q])=>{const p=byId(+id);return p?`<div class="line"><div class="th">${ic(p.k)}</div><div><div class="sm">${p.n}</div><div class="qty" style="margin-top:4px"><button data-cq="${id}" data-d="-1" aria-label="Less">−</button><span style="min-width:24px;text-align:center">${q}</span><button data-cq="${id}" data-d="1" aria-label="More">+</button></div></div><b class="sm">${ksh(p.p*q)}</b></div>`:''}).join(''):'<p class="mut">Your cart is empty.</p><a class="btn p" href="#shop">Browse the shop</a>';
+  const s=subtotal();
+  $('#dFoot').innerHTML=e.length?`<div class="tot"><span>Subtotal (incl. VAT)</span><b>${ksh(s)}</b></div><div class="tot"><span>Delivery: ${zones[zone][0]}</span><b>${delFee()?ksh(delFee()):'Free'}</b></div>${zones[zone][1]&&s<FREE?`<div class="sm mut">Add ${ksh(FREE-s)} more for free delivery.</div><div class="bar"><i style="width:${s/FREE*100}%"></i></div>`:''}<div class="tot big"><span>Total</span><span>${ksh(s+delFee())}</span></div><button class="btn p" id="checkout">Checkout</button>`:''}
+ else{
+  $('#dBody').innerHTML=quote.length?'<p class="sm mut">Items here are sent to AXIS for a firm quote. Prices shown are estimates.</p>'+quote.map((q,i)=>`<div class="line" style="grid-template-columns:minmax(0,1fr) auto auto"><div><div class="sm"><b>${esc(q.t)}</b></div><div class="sm mut">${esc(q.d)}</div></div><span class="sm">${q.v?ksh(q.v):''}</span><button class="x" style="width:36px;height:36px;font-size:1.25rem" data-rq="${i}" aria-label="Remove">×</button></div>`).join(''):'<p class="mut">No items yet. Add bundles from the solution finder, estimates from the planners, or bulk requests from any product.</p>';
+  const t=quote.reduce((a,q)=>a+(q.v||0),0);
+  $('#dFoot').innerHTML=quote.length?`<div class="tot big"><span>Estimate</span><span>${ksh(t)}</span></div><a class="btn p" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(quoteText())}">Send on WhatsApp</a><button class="btn" id="qCopy">Copy quote request</button><button class="btn s" id="qClear">Clear basket</button>`:''}}
+const quoteText=()=>'Hello AXIS, please quote for:\n'+quote.map((q,i)=>`${i+1}. ${q.t} (${q.d})${q.v?' ~'+ksh(q.v):''}`).join('\n');
+function openDrawer(t){tab=t;renderDrawer();$('#drawer').hidden=false;$('#scrim').hidden=false;$('#closeD').focus()}
+function closeDrawer(){$('#drawer').hidden=true;$('#scrim').hidden=true}
+$('#openCart').onclick=()=>openDrawer('cart');$('#openQuote').onclick=()=>openDrawer('quote');$('#closeD').onclick=closeDrawer;$('#scrim').onclick=closeDrawer;
+$('#tCart').onclick=()=>{tab='cart';renderDrawer()};$('#tQuote').onclick=()=>{tab='quote';renderDrawer()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer()});
+$('#drawer').addEventListener('click',e=>{
+ const c=e.target.closest('[data-cq]');if(c){const id=c.dataset.cq;cart[id]+=+c.dataset.d;if(cart[id]<=0)delete cart[id];save();renderDrawer();return}
+ const r=e.target.closest('[data-rq]');if(r){quote.splice(+r.dataset.rq,1);save();renderDrawer();return}
+ if(e.target.id==='qClear'){quote=[];save();renderDrawer()}
+ if(e.target.id==='qCopy'){navigator.clipboard.writeText(quoteText()).then(()=>toast('Quote request copied'),()=>toast('Copy was blocked by the browser'))}
+ if(e.target.id==='checkout'){closeDrawer();checkout()}});
+
+/* checkout */
+function checkout(){const s=subtotal(),tot=s+delFee();
+ openDlg(`<h2>Checkout</h2><p class="sm mut">We confirm stock and delivery time by phone or WhatsApp before dispatch.</p><form id="coF" class="g" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"><label>Full name<input name="n" required></label><label>Phone (M-Pesa)<input name="p" type="tel" required placeholder="07XX XXX XXX"></label><label>Delivery<select name="z">${zones.map((z,i)=>`<option value="${i}" ${i===zone?'selected':''}>${z[0]}</option>`).join('')}</select></label><label>Address or landmark<input name="a"></label><label>Company name (optional)<input name="co"></label><label>KRA PIN for invoice (optional)<input name="pin" placeholder="P000000000X"></label>
+ <fieldset style="grid-column:1/-1;border:1px solid var(--line);border-radius:10px"><legend style="font-weight:700">Payment</legend>${['M-Pesa (Lipa na M-Pesa)','Pay on delivery (M-Pesa or cash)','Bank transfer or LPO (businesses)'].map((m,i)=>`<label class="ck"><input type="radio" name="pm" value="${i}" ${i?'':'checked'}>${m}</label>`).join('')}</fieldset>
+ <div style="grid-column:1/-1" class="tot big"><span>To pay</span><span>${ksh(tot)}</span></div><button class="btn p" style="grid-column:1/-1">Place order</button></form><div id="coOut"></div>`);
+ $('#coF').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),ref='AX-'+String(Date.now()).slice(-6),pm=+f.get('pm');
+  const z=zones[+f.get('z')],items=Object.entries(cart).map(([id,q])=>{const p=byId(+id);return `${q} x ${p.n} @ ${ksh(p.p)} = ${ksh(p.p*q)}`}).join('\n'),pms=['M-Pesa','Pay on delivery','Bank transfer / LPO'];
+  const order=`NEW ORDER ${ref}\n\n${items}\n\nSubtotal: ${ksh(s)}\nDelivery (${z[0]}): ${delFee()?ksh(delFee()):'Free'}\nTOTAL: ${ksh(tot)}\nPayment: ${pms[pm]}\n\nName: ${f.get('n')}\nPhone: ${f.get('p')}\nAddress: ${f.get('a')||'-'}${f.get('co')?'\nCompany: '+f.get('co'):''}${f.get('pin')?'\nKRA PIN: '+f.get('pin'):''}`;
+  e.target.hidden=true;$('#coOut').innerHTML='<p class="mut">Sending your order…</p>';
+  sendForm('Order '+ref+' - '+ksh(tot),order).then(ok=>{
+   const pay=pm===0?(CONFIG.till?`<p><b>Pay now:</b> M-Pesa → Lipa na M-Pesa → Buy Goods → Till <b>${CONFIG.till}</b>, amount <b>${ksh(tot)}</b>.</p>`:CONFIG.paybill?`<p><b>Pay now:</b> M-Pesa → Lipa na M-Pesa → Paybill <b>${CONFIG.paybill}</b>, account <b>${ref}</b>, amount <b>${ksh(tot)}</b>.</p>`:'<p>We will send you M-Pesa payment details on WhatsApp.</p>'):pm===1?'<p>Pay by M-Pesa or cash when your order arrives.</p>':'<p>We will email bank details or confirm your LPO.</p>';
+   $('#coOut').innerHTML=`<div class="card" style="margin-top:16px"><h3>Order ${ref}${ok?' received':' ready to send'}</h3>${pay}<p class="sm">${ok?'We have your order and will confirm on '+esc(f.get('p'))+' shortly. You can also send it on WhatsApp for a faster reply.':'<b>Tap the button below to send your order to AXIS on WhatsApp.</b>'}</p><a class="btn p" target="_blank" rel="noopener" href="${waLink(order)}">Send order on WhatsApp</a></div>`;
+   cart={};save();renderDrawer()})})}
+
+/* dialog */
+const dlg=$('#dlg');
+function openDlg(h){$('#dlgBody').innerHTML=h;if(!dlg.open)dlg.showModal()}
+function closeDlg(){dlg.close()}
+$('#closeDlg').onclick=closeDlg;dlg.addEventListener('click',e=>{if(e.target===dlg)closeDlg()});
+
+/* ---------- global search ---------- */
+const sIdx=[...services.map(s=>({t:s[0],h:'#'+s[1],k:'Page'})),...nets.map(s=>({t:s[0],h:'#networking',k:'Networking'})),...sols.map(s=>({t:s[0],h:'#solutions',k:'Solution'})),...repairs.map(r=>({t:r[0],h:'#repair',k:'Repair'})),...inds.map(d=>({t:d.n,h:'#industries',k:'Industry'})),...guides.map(g=>({t:g.t,h:'#resources',k:'Guide'})),{t:'Contact us',h:'#contact',k:'Page'},{t:'About AXIS',h:'#about',k:'Page'}];
+$('#q').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim(),box=$('#qres');if(q.length<2){box.hidden=true;return}
+ const ps=P.filter(p=>p.n.toLowerCase().includes(q)||p.c.includes(q)).slice(0,5),ss=sIdx.filter(s=>s.t.toLowerCase().includes(q)).slice(0,5);box.innerHTML='';
+ ps.forEach(p=>{const a=document.createElement('a');a.href='#shop';a.dataset.open=p.id;a.innerHTML=`<span class="sm mut">Product · ${ksh(p.p)}</span><br>`;a.append(p.n);box.append(a)});
+ ss.forEach(s=>{const a=document.createElement('a');a.href=s.h;a.innerHTML=`<span class="sm mut">${s.k}</span><br>`;a.append(s.t);box.append(a)});
+ if(!ps.length&&!ss.length){const p=document.createElement('p');p.className='mut';p.textContent='Nothing found. Try "laptop", "CCTV" or "POS".';box.append(p)}
+ box.hidden=false});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#qres').hidden=true;else if(e.target.closest('#qres a')){$('#qres').hidden=true;$('#q').value=''}});
+
+/* ---------- about ---------- */
+$('#values').innerHTML=values.map(v=>`<div class="card"><h3>${v[0]}</h3><p class="mut sm" style="margin:0">${v[1]}</p></div>`).join('');
+$('#team').innerHTML=team.map(t=>`<div class="card"><div style="width:64px;height:64px;border-radius:50%;background:var(--sea);margin-bottom:10px"></div><h3>[Name]</h3><b class="sm">${t[0]}</b><p class="mut sm" style="margin:0">${t[1]}</p></div>`).join('');
+let pf='All';
+function renderProj(){const cs=['All',...new Set(projects.map(p=>p.c))];$('#projChips').innerHTML=cs.map(c=>`<button class="chip" data-pf="${c}" aria-pressed="${c===pf}">${c}</button>`).join('');$('#projects').innerHTML=projects.filter(p=>pf==='All'||p.c===pf).map(projCard).join('')}
+$('#projChips').addEventListener('click',e=>{const b=e.target.closest('[data-pf]');if(b){pf=b.dataset.pf;renderProj()}});
+
+/* ---------- solutions ---------- */
+$('#solList').innerHTML=sols.map((s,i)=>`<article class="card" ${cv(i)}><div class="ico">${ic(s[1])}</div><h3>${s[0]}</h3><p class="mut sm">${s[2]}</p><ul class="sm" style="padding-left:18px">${s[3].map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn s" data-qa="${esc(s[0])}" data-qd="Demo and quote request">Request a demo</button></article>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-qa]');if(b){addQuote(b.dataset.qa,b.dataset.qd,0);toast('Added to quote basket')}});
+let till={},tillPaid=null;
+function renderTill(){$('#tillItems').innerHTML=tillItems.map((t,i)=>`<button data-ti="${i}">${t[0]}<br><b>${t[1]}</b></button>`).join('');
+ const l=Object.entries(till),tot=l.reduce((a,[i,q])=>a+tillItems[i][1]*q,0),vat=tot*16/116;
+ if(tillPaid){$('#tillCart').innerHTML=`<div class="rcpt">AXIS DEMO SUPERMARKET<br>--------------------------------<br>${tillPaid.l.map(([i,q])=>`${q} x ${tillItems[i][0]}`.padEnd(24,'.')+String(tillItems[i][1]*q).padStart(8,'.')).join('<br>')}<br>--------------------------------<br>TOTAL KES ${tillPaid.t.toFixed(2)}<br>VAT 16% incl. ${(tillPaid.t*16/116).toFixed(2)}<br>Paid: ${tillPaid.m}<br>${tillPaid.r}<br>eTIMS invoice: DEMO-${tillPaid.r.slice(-5)}</div><button class="btn p" id="tillNew" style="margin-top:12px">New sale</button>`;return}
+ $('#tillCart').innerHTML=`<h3>Current sale</h3>${l.length?l.map(([i,q])=>`<div class="tot sm"><span>${q} × ${tillItems[i][0]}</span><span>${tillItems[i][1]*q}</span></div>`).join(''):'<p class="mut sm">Tap a product to add it.</p>'}<hr style="border:0;border-top:1px solid var(--line)"><div class="tot sm mut"><span>VAT 16% (included)</span><span>${vat.toFixed(2)}</span></div><div class="tot big"><span>Total</span><span>${ksh(tot)}</span></div><div class="row" style="margin-top:12px"><button class="btn p" data-pay="M-Pesa" ${l.length?'':'disabled'}>M-Pesa</button><button class="btn" data-pay="Cash" ${l.length?'':'disabled'}>Cash</button><button class="btn s" id="tillClr">Clear</button></div><div id="tillMsg" class="sm" style="margin-top:10px"></div>`}
+$('#tillItems').addEventListener('click',e=>{const b=e.target.closest('[data-ti]');if(b){till[b.dataset.ti]=(till[b.dataset.ti]||0)+1;renderTill()}});
+$('#tillCart').addEventListener('click',e=>{
+ if(e.target.id==='tillClr'){till={};renderTill()}
+ if(e.target.id==='tillNew'){till={};tillPaid=null;renderTill()}
+ const p=e.target.closest('[data-pay]');if(p){const l=Object.entries(till),t=l.reduce((a,[i,q])=>a+tillItems[i][1]*q,0),m=p.dataset.pay;
+  const done=()=>{tillPaid={l,t,m,r:m==='M-Pesa'?'M-Pesa ref: DEMO'+Math.random().toString(36).slice(2,8).toUpperCase():'Cash received'};renderTill()};
+  if(m==='M-Pesa'){$('#tillMsg').textContent='Payment prompt sent to customer phone… waiting for confirmation (demo)';$$('#tillCart button').forEach(b=>b.disabled=true);setTimeout(done,1800)}else done()}});
+
+/* ---------- development ---------- */
+$('#devList').innerHTML=devs.map((d,i)=>`<article class="card" ${cv(i)}><div class="ico">${ic(d[1])}</div><h3>${d[0]}</h3><p class="mut sm" style="margin:0">${d[2]}</p></article>`).join('');
+$('#stack').innerHTML=stack.map(s=>`<div class="card"><h3>${s[0]}</h3><p class="mut sm" style="margin:0">${s[1]}</p></div>`).join('');
+$('#estType').innerHTML=estTypes.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');
+$('#estFeat').innerHTML=estFeat.map((f,i)=>`<label class="ck"><input type="checkbox" data-ef="${i}">${f[0]}</label>`).join('');
+function renderEst(){const t=estTypes[+$('#estType').value],fs=$$('[data-ef]:checked').map(c=>estFeat[+c.dataset.ef]),w=t[1]+fs.reduce((a,f)=>a+f[1],0),c=t[2]+fs.reduce((a,f)=>a+f[2],0);
+ $('#estOut').innerHTML=`<p class="mut sm" style="margin:0">Rough budget</p><div class="big">${ksh(c*.85)} – ${ksh(c*1.3)}</div><p class="mut sm" style="margin:14px 0 0">Timeline</p><div class="big">${Math.ceil(w*.9)} – ${Math.ceil(w*1.3)} weeks</div><div style="margin:16px 0" class="sm">${[['Discover & design',.2],['Build',.55],['Test & launch',.25]].map(s=>`<div style="margin-bottom:6px">${s[0]}<div class="bar"><i style="width:${s[1]*100}%"></i></div></div>`).join('')}</div><button class="btn p" id="estAdd">Add to quote</button>`;
+ $('#estAdd').onclick=()=>{addQuote(t[0],fs.map(f=>f[0]).join(', ')||'Core features',c);toast('Added to quote basket')}}
+$('#estType').addEventListener('change',renderEst);$('#estFeat').addEventListener('change',renderEst);
+
+/* ---------- repair ---------- */
+$('#repairTbl').innerHTML=repairs.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2].toLocaleString('en-KE')}</td></tr>`).join('');
+function renderPlans(){const n=+$('#devs').value;$('#devN').textContent=n;$('#plans').innerHTML=plans.map(p=>`<article class="card plan ${p[3]?'hl':''}">${p[3]?'<span class="tag m" style="align-self:start">Most chosen</span>':''}<h3>${p[0]}</h3><div><span class="big">${ksh(p[1]*n)}</span><span class="mut sm"> / month</span></div><span class="sm mut">${ksh(p[1])} per device</span><ul class="sm">${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn s" style="margin-top:auto" data-qa="${p[0]} maintenance plan" data-qd="${n} devices">Choose ${p[0]}</button></article>`).join('')}
+$('#devs').addEventListener('input',renderPlans);
+const stages=['Booked','Received at workshop','Diagnosed, quote sent','Repair in progress','Ready for collection'];
+$('#bookF').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),tk='AXR-'+String(Math.floor(1000+Math.random()*9000));
+ const msg=`REPAIR BOOKING ${tk}\nName: ${f.get('n')}\nPhone: ${f.get('p')}\nDevice: ${f.get('d')}\nIssue: ${f.get('i')}\nService: ${f.get('m')}`;
+ sendForm('Repair booking '+tk,msg).then(ok=>{$('#bookOut').innerHTML=`<div class="card" style="background:var(--sea);border:0;margin-top:14px"><h3>Booking ${tk}</h3><p class="sm">${ok?'Thanks, '+esc(f.get('n'))+'. We have your booking and will call you to confirm.':'<b>Tap below to send your booking to AXIS on WhatsApp.</b>'} Keep this ticket number for updates.</p><a class="btn p s" target="_blank" rel="noopener" href="${waLink(msg)}">Send on WhatsApp</a></div>`});e.target.reset();$('#tk').value=tk});
+$('#trackF').addEventListener('submit',e=>{e.preventDefault();const tk=$('#tk').value.trim().toUpperCase(),o=$('#trackOut');o.innerHTML=`<p class="sm">Our technicians update you directly. Tap below to ask for the latest status of ${esc(tk||'your repair')}.</p><a class="btn p s" target="_blank" rel="noopener" href="${waLink('Hello AXIS, please update me on repair '+(tk||''))}">Ask on WhatsApp</a>`});
+
+/* ---------- networking ---------- */
+$('#netList').innerHTML=nets.map((d,i)=>`<article class="card" ${cv(i)}><div class="ico">${ic(d[1])}</div><h3>${d[0]}</h3><p class="mut sm">${d[2]}</p><button class="btn s" data-qa="${d[0]}" data-qd="Site survey request">Request a site survey</button></article>`).join('');
+function renderPlan(){const U=+$('#nU').value,F=+$('#nF').value,C=+$('#nC').value,D=+$('#nD').value;$('#vU').textContent=U;$('#vF').textContent=F;$('#vC').textContent=C;$('#vD').textContent=D;
+ const ap=Math.max(F,Math.ceil(U/25)),wired=Math.ceil(U*.6),poePorts=ap+C,rows=[];
+ rows.push(['Wi-Fi 6 access points',ap,14500]);
+ if(wired)rows.push(['24-port managed switch',Math.ceil(wired/22),28000]);
+ if(poePorts)rows.push(['8-port PoE switch',Math.ceil(poePorts/7),11800]);
+ rows.push(['Cat6 cable, 305m box',Math.max(1,Math.ceil((wired+ap+C)*30/305)),17500]);
+ if(C)rows.push(['4MP IP cameras',C,7800],['NVR with storage',Math.ceil(C/16),C>16?42000:22000]);
+ if(D)rows.push(['Access control terminals',D,18900]);
+ if($('#nFw').checked)rows.push(['Business firewall',1,U>50?120000:62000]);
+ if($('#nWan').checked)rows.push(['Dual-WAN router',1,15900]);
+ if($('#nNas').checked)rows.push(['2-bay NAS with drives',1,52000]);
+ rows.push(['Network rack UPS 1.5kVA',F,16500]);
+ const hw=rows.reduce((a,r)=>a+r[1]*r[2],0),lab=Math.round((wired+ap+C+D)*1800+hw*.08);
+ $('#planOut').innerHTML=`<h3>Starting equipment list</h3><div class="scroll"><table><thead><tr><th>Item</th><th class="n">Qty</th><th class="n">Total</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${(r[1]*r[2]).toLocaleString('en-KE')}</td></tr>`).join('')}<tr><td>Installation, cabling labour, testing</td><td class="n">1</td><td class="n">${lab.toLocaleString('en-KE')}</td></tr></tbody></table></div><div class="tot big" style="margin-top:12px"><span>Estimate</span><span>${ksh(hw+lab)}</span></div><p class="sm mut">Assumes about 30m of cable per point. A site survey confirms routes and quantities.</p><button class="btn p" id="planAdd">Add to quote</button>`;
+ $('#planAdd').onclick=()=>{addQuote('Network installation',`${U} users, ${F} floor(s), ${C} cameras, ${D} doors`,hw+lab);toast('Added to quote basket')}}
+['#nU','#nF','#nC','#nD','#nFw','#nWan','#nNas'].forEach(s=>$(s).addEventListener('input',renderPlan));
+let ans=st.get('audit',{});
+function renderAudit(){$('#auditQ').innerHTML=audit.map((q,i)=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><p style="margin:0 0 6px">${q}</p><div class="chips"><button class="chip" data-au="${i}" data-v="1" aria-pressed="${ans[i]===1}">Yes</button><button class="chip" data-au="${i}" data-v="0" aria-pressed="${ans[i]===0}">No</button><button class="chip" data-au="${i}" data-v="2" aria-pressed="${ans[i]===2}">Not sure</button></div></div>`).join('');
+ const yes=Object.values(ans).filter(v=>v===1).length,todo=audit.filter((q,i)=>ans[i]===0||ans[i]===2),done=Object.keys(ans).length;
+ $('#auditScore').innerHTML=`<div class="card"><p class="mut sm" style="margin:0">Your score</p><div class="big">${yes} / 10</div><div class="bar" style="margin:10px 0"><i style="width:${yes*10}%"></i></div><p class="sm">${done<10?`${10-done} question${10-done===1?'':'s'} left.`:yes>=8?'Strong. Keep testing backups and training staff.':yes>=5?'Reasonable, with gaps worth fixing soon.':'High risk. Start with backups and antivirus.'}</p>${todo.length?`<p style="margin:0 0 4px;font-weight:700">To fix</p><ul class="sm" style="padding-left:18px">${todo.map(t=>`<li>${t}</li>`).join('')}</ul><button class="btn s p" data-qa="Security review" data-qd="${todo.length} gaps from self-check">Get help fixing these</button>`:''}</div>`}
+$('#auditQ').addEventListener('click',e=>{const b=e.target.closest('[data-au]');if(!b)return;ans[b.dataset.au]=+b.dataset.v;st.set('audit',ans);renderAudit()});
+
+/* ---------- industries ---------- */
+$('#indList').innerHTML=inds.map((d,i)=>`<article class="card" ${cv(i)}><div class="row"><div class="ico">${ic(d.k)}</div><h3 style="margin:0">${d.n}</h3></div><p class="sm" style="margin-top:12px"><b>Common problems:</b> ${d.pain}</p><p style="margin:0 0 4px;font-weight:700" class="sm">What we set up</p><div class="chips" style="margin-bottom:14px">${d.sol.map(s=>`<span class="tag">${s}</span>`).join('')}</div><button class="btn s p" data-ind="${i}">Build my bundle</button></article>`).join('');
+$('#indList').addEventListener('click',e=>{const b=e.target.closest('[data-ind]');if(!b)return;fi=+b.dataset.ind;fOff=new Set();renderFinder();location.hash='home';setTimeout(()=>$('#finder').scrollIntoView({behavior:'smooth'}),30)});
+
+/* ---------- resources ---------- */
+let rg='All';
+function renderGuides(){const tags=['All',...new Set(guides.map(g=>g.g))],q=$('#rq').value.toLowerCase();$('#rChips').innerHTML=tags.map(t=>`<button class="chip" data-rg="${t}" aria-pressed="${t===rg}">${t}</button>`).join('');
+ const l=guides.map((g,i)=>[g,i]).filter(([g])=>(rg==='All'||g.g===rg)&&(!q||(g.t+g.s+g.b).toLowerCase().includes(q)));
+ $('#guides').innerHTML=l.length?l.map(([g,i])=>`<article class="card"><span class="tag">${g.g}</span> <span class="sm mut">${g.m} min read</span><h3 style="margin-top:10px">${g.t}</h3><p class="mut sm">${g.s}</p><button class="btn s" data-gd="${i}">Read guide</button></article>`).join(''):'<p class="mut">No guides match.</p>'}
+$('#rChips').addEventListener('click',e=>{const b=e.target.closest('[data-rg]');if(b){rg=b.dataset.rg;renderGuides()}});
+$('#rq').addEventListener('input',renderGuides);
+$('#guides').addEventListener('click',e=>{const b=e.target.closest('[data-gd]');if(!b)return;const g=guides[+b.dataset.gd];openDlg(`<span class="tag">${g.g}</span><h2 style="margin-top:10px">${g.t}</h2><p class="lead">${g.s}</p><p>${g.b}</p><div class="row"><a class="btn p" href="#contact" id="gContact">Ask an AXIS expert</a></div>`);$('#gContact').onclick=closeDlg});
+$('#faq').innerHTML=faqs.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('#downloads').innerHTML=['Company profile (PDF)','Current price list (PDF)','Maintenance plan terms','Warranty and returns policy'].map(d=>`<div class="card row" style="justify-content:space-between;padding:14px 16px"><span>${d}</span><button class="btn s" data-qa="${d}" data-qd="Please email me a copy">Request</button></div>`).join('');
+
+/* ---------- contact & footer ---------- */
+$('#contactF').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+ const msg=`Hello AXIS,\n\n${f.get('m')}\n\nTopic: ${f.get('t')}\nName: ${f.get('n')}${f.get('c')?' ('+f.get('c')+')':''}\nPhone: ${f.get('p')}${f.get('e')?'\nEmail: '+f.get('e'):''}`+(quote.length?'\n\n'+quoteText():'');
+ $('#contactOut').innerHTML='<p class="mut">Sending…</p>';
+ sendForm('Website enquiry: '+f.get('t'),msg,f.get('e')).then(ok=>{$('#contactOut').innerHTML=`<div class="card" style="background:var(--sea);border:0;margin-top:14px"><h3>${ok?'Message sent':'Almost done'}</h3><p class="sm">${ok?'Thanks. We usually reply within one working day. For anything urgent, WhatsApp us.':'Tap below to send your message on WhatsApp, or email it to '+CONFIG.email+'.'}</p><div class="row"><a class="btn p" target="_blank" rel="noopener" href="${waLink(msg)}">Send on WhatsApp</a><button class="btn" id="cCopy">Copy message</button></div></div>`;
+ $('#cCopy').onclick=()=>navigator.clipboard.writeText(msg).then(()=>toast('Message copied'),()=>toast('Copy was blocked by the browser'));if(ok)e.target.reset()})});
+$('#ftShop').innerHTML=cats.slice(1,7).map(c=>`<li><a href="#shop" data-fcat="${c[0]}">${c[1]}</a></li>`).join('');
+$('#ftShop').addEventListener('click',e=>{const a=e.target.closest('[data-fcat]');if(a){sf.cat=a.dataset.fcat;renderShop()}});
+$('#newsF').addEventListener('submit',e=>{e.preventDefault();const v=e.target.querySelector('input').value;sendForm('Newsletter signup',v,v).then(ok=>toast(ok?'Thanks, you are subscribed.':'Thanks. Please email us to subscribe for now.'));e.target.reset()});
+
+/* ---------- accessibility controls ---------- */
+$('#skip').addEventListener('click',e=>{e.preventDefault();const m=$('#main');m.focus();m.scrollIntoView()});
+function setTs(v){document.documentElement.style.fontSize=v+'%';$$('[data-ts]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ts==v));st.set('ts',v)}
+$$('[data-ts]').forEach(b=>b.addEventListener('click',()=>setTs(b.dataset.ts)));
+setTs(st.get('ts','100'));
+/* ---------- init ---------- */
+renderFinder();renderShop();renderZone();renderDrawer();renderProj();renderTill();renderEst();renderPlans();renderPlan();renderAudit();renderGuides();route();
+}
+</script>
+</body>
+</html>
